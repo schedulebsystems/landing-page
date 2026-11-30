@@ -4,7 +4,21 @@
  */
 export const SITE = {
   name: "Skedoole",
-  legalName: "Skedoole Tecnologia",
+  // Nome de marca (não é razão social: ainda não há CNPJ).
+  legalName: "Skedoole",
+  /**
+   * Fornecedor do serviço enquanto a Skedoole opera em nome de pessoa física
+   * (até a abertura do CNPJ). Exigido pelo Decreto 7.962/2013 (art. 2º).
+   * TODO: preencher os placeholders entre colchetes antes de publicar.
+   */
+  legal: {
+    fornecedorNome: "[NOME COMPLETO DO SÓCIO]",
+    fornecedorCpf: "[CPF DO SÓCIO]",
+    endereco: "[ENDEREÇO PARA CORRESPONDÊNCIA]",
+    email: "[E-MAIL DE CONTATO E PRIVACIDADE]",
+    foro: "[CIDADE/UF]",
+    vigencia: "1º de dezembro de 2026",
+  },
   domain: "skedoole.com.br",
   get url() {
     return (

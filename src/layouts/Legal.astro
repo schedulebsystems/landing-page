@@ -1,0 +1,138 @@
+---
+/**
+ * Layout das páginas legais (/termos, /privacidade), escritas em Markdown.
+ * O frontmatter de cada .md define title, description e atualizado.
+ */
+import Base from "@layouts/Base.astro";
+import "@styles/cartela.css";
+import Nav from "../cartela/Nav.astro";
+import Rodape from "../cartela/Rodape.astro";
+
+interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+    atualizado: string;
+    canonical: string;
+  };
+}
+
+const { frontmatter } = Astro.props;
+---
+<Base
+  title={frontmatter.title}
+  description={frontmatter.description}
+  bodyClass="cartela"
+  canonical={frontmatter.canonical}
+>
+  <Fragment slot="head">
+    <meta name="theme-color" content="#f3f2ef" />
+  </Fragment>
+  <Nav />
+  <main id="main" class="legal">
+    <article class="c-wrap legal-in">
+      <header class="legal-cab">
+        <h1>{frontmatter.title}</h1>
+        <p class="legal-data">Última atualização: {frontmatter.atualizado}</p>
+      </header>
+      <div class="legal-corpo">
+        <slot />
+      </div>
+    </article>
+  </main>
+  <Rodape />
+</Base>
+
+<style>
+  .legal {
+    background: var(--porcelana);
+    color: var(--tinta);
+    padding-block: clamp(6.5rem, 12vw, 9rem) clamp(3rem, 8vw, 5rem);
+  }
+  .legal-in {
+    max-width: 46rem;
+  }
+  .legal-cab {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--linha);
+  }
+  .legal-cab h1 {
+    font-family: var(--f-display);
+    font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+  }
+  .legal-data {
+    margin-top: 0.75rem;
+    font-size: var(--t-mini);
+    color: var(--tinta-2);
+  }
+  .legal-corpo {
+    font-size: var(--t-corpo);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+  .legal-corpo :global(h2) {
+    font-family: var(--f-display);
+    font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
+    line-height: 1.25;
+    margin: 2.75rem 0 0.9rem;
+    scroll-margin-top: 6rem;
+  }
+  .legal-corpo :global(h3) {
+    font-size: 1.1rem;
+    margin: 1.75rem 0 0.6rem;
+  }
+  .legal-corpo :global(p),
+  .legal-corpo :global(ul),
+  .legal-corpo :global(ol) {
+    margin-bottom: 1rem;
+  }
+  .legal-corpo :global(ul),
+  .legal-corpo :global(ol) {
+    padding-left: 1.4rem;
+  }
+  .legal-corpo :global(ul) {
+    list-style: disc;
+  }
+  .legal-corpo :global(ol) {
+    list-style: decimal;
+  }
+  .legal-corpo :global(li) {
+    margin-bottom: 0.4rem;
+  }
+  .legal-corpo :global(a) {
+    color: var(--amora);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .legal-corpo :global(strong) {
+    font-weight: 700;
+  }
+  .legal-corpo :global(table) {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin-bottom: 1.25rem;
+    font-size: var(--t-mini);
+  }
+  .legal-corpo :global(th),
+  .legal-corpo :global(td) {
+    border: 1px solid var(--linha);
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    min-width: 10rem;
+  }
+  .legal-corpo :global(th) {
+    background: var(--louca);
+    font-weight: 700;
+  }
+  .legal-corpo :global(hr) {
+    border: 0;
+    border-top: 1px solid var(--linha);
+    margin: 2.5rem 0;
+  }
+</style>
