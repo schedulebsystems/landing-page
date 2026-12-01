@@ -294,6 +294,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Meus dados e os dos meus clientes ficam seguros?",
-    a: "Seguimos a LGPD. Os dados são seus: não vendemos lista, não usamos seus clientes em campanha e você exporta tudo quando quiser.",
+    a: "Seguimos a LGPD. Os dados são seus: não vendemos lista, não usamos seus clientes em campanha e, se pedir, enviamos uma cópia dos seus dados. Detalhes na Política de Privacidade (skedoole.com.br/privacidade).",
   },
 ];
