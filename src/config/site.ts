@@ -12,11 +12,11 @@ export const SITE = {
    * TODO: preencher os placeholders entre colchetes antes de publicar.
    */
   legal: {
-    fornecedorNome: "[NOME COMPLETO DO SÓCIO]",
-    fornecedorCpf: "[CPF DO SÓCIO]",
-    endereco: "[ENDEREÇO PARA CORRESPONDÊNCIA]",
-    email: "[E-MAIL DE CONTATO E PRIVACIDADE]",
-    foro: "[CIDADE/UF]",
+    fornecedorNome: "Matheus Borges Nunes",
+    fornecedorCpf: "100.876.629-14",
+    endereco: "Rua dois de setembro, 3020",
+    email: "mborgesnunes@hotmail.com",
+    foro: "Blumenau / SC",
     vigencia: "1º de dezembro de 2026",
   },
   domain: "skedoole.com.br",
