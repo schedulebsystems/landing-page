@@ -1,0 +1,58 @@
+---
+/**
+ * Aparelho único do site: a moldura é o WhatsAppChatScene do skedoole-video
+ * (still "LandingMoldura") com a tela vazada; o conteúdo da tela entra pelo slot.
+ * Regerar a moldura e as telas: `bash scripts/landing-celulares.sh <landing>` no skedoole-video.
+ *
+ * Geometria da moldura (874×1810): tela em x 21, y 14, 832×1782, raio 104.
+ */
+import { Image } from "astro:assets";
+import moldura from "../assets/celular/moldura.png";
+
+interface Props {
+  class?: string;
+  label?: string;
+  [key: string]: unknown;
+}
+const { class: classe, label, ...resto } = Astro.props;
+---
+<div class:list={["cel", classe]} aria-label={label} role={label ? "img" : undefined} {...resto}>
+  <div class="cel-tela"><slot /></div>
+  <Image src={moldura} alt="" class="cel-moldura" widths={[437, 874]} sizes="(min-width: 960px) 340px, 80vw" />
+</div>
+
+<style>
+  .cel {
+    position: relative;
+    aspect-ratio: 874 / 1810;
+    /* a largura vem de quem usa (classe passada no componente) */
+    border-radius: 13.5% / 6.5%;
+    box-shadow: 0 50px 90px -40px rgb(19 19 22 / 0.7), 0 20px 40px -24px rgb(19 19 22 / 0.5);
+  }
+  .cel-tela {
+    position: absolute;
+    left: 2.403%;
+    top: 0.7735%;
+    width: 95.195%;
+    height: 98.453%;
+    border-radius: 12.5% / 5.836%;
+    overflow: hidden;
+    isolation: isolate;
+    background: #111b21;
+  }
+  .cel-tela > :global(img),
+  .cel-tela > :global(video) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .cel-moldura {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+  }
+</style>

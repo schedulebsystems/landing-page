@@ -1,11 +1,11 @@
 ---
 /**
  * A dor, antes da virada (ConversaIA): cliente manda mensagem fora de hora, ninguém responde,
- * ela marca com o concorrente. Celular = WhatsAppChatScene do skedoole-video
- * (still "LandingDorCelular", src/landing/index.tsx), renderizado com fundo transparente.
+ * ela marca com o concorrente. Tela = WhatsAppChatScene do skedoole-video (still "LandingDorCelular").
  */
 import { Image } from "astro:assets";
-import celular from "../assets/dor-celular.png";
+import Celular from "./Celular.astro";
+import tela from "../assets/celular/tela-dor.png";
 ---
 <section id="dor" class="c-sec dor" aria-labelledby="dor-titulo">
   <div class="c-wrap dor-grid">
@@ -17,15 +17,14 @@ import celular from "../assets/dor-celular.png";
       <p class="dor-soco" data-sobe>Não falta cliente. Falta resposta.</p>
     </div>
 
-    <div class="dor-cel">
+    <Celular class="dor-cel">
       <Image
-        src={celular}
+        src={tela}
         alt="WhatsApp do Studio Camila: três mensagens da cliente, às 21:03, 21:20 e 21:47, todas sem resposta"
-        widths={[480, 720, 960, 1240]}
-        sizes="(min-width: 960px) 620px, 120vw"
-        class="dor-cel-img"
+        widths={[320, 640, 832]}
+        sizes="(min-width: 960px) 320px, 74vw"
       />
-    </div>
+    </Celular>
   </div>
 </section>
 
@@ -53,20 +52,8 @@ import celular from "../assets/dor-celular.png";
     }
   }
 
-  .dor {
-    overflow-x: clip;
-  }
-  /* .dor-cel tem a largura do APARELHO. O PNG (1520 px) tem 268 px de margem transparente
-     para a sombra em cada lado, em volta de um aparelho de 984 px: 268 / 984 = 27,2%. */
   .dor-cel {
     justify-self: center;
-    width: min(440px, 78vw);
-  }
-  .dor-cel-img {
-    display: block;
-    width: 154.5%;
-    max-width: none;
-    height: auto;
-    margin: -27.2%;
+    width: min(320px, 74vw);
   }
 </style>
