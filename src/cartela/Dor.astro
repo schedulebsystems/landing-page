@@ -1,13 +1,11 @@
 ---
 /**
  * A dor, antes da virada (ConversaIA): cliente manda mensagem fora de hora, ninguém responde,
- * ela marca com o concorrente. Mesmo salão de exemplo da conversa da Secretária 24h.
+ * ela marca com o concorrente. Celular = WhatsAppChatScene do skedoole-video
+ * (still "LandingDorCelular", src/landing/index.tsx), renderizado com fundo transparente.
  */
-const msgs = [
-  { t: "Oi! Tem horário pra escova amanhã?", h: "21:03" },
-  { t: "Pode ser qualquer hora de manhã", h: "21:20" },
-  { t: "??", h: "21:47" },
-];
+import { Image } from "astro:assets";
+import celular from "../assets/dor-celular.png";
 ---
 <section id="dor" class="c-sec dor" aria-labelledby="dor-titulo">
   <div class="c-wrap dor-grid">
@@ -19,24 +17,14 @@ const msgs = [
       <p class="dor-soco" data-sobe>Não falta cliente. Falta resposta.</p>
     </div>
 
-    <div class="dor-cel" aria-label="Conversa no WhatsApp: três mensagens da cliente para o salão, todas sem resposta">
-      <div class="dor-tela">
-        <div class="dor-topo">
-          <span class="dor-avatar" aria-hidden="true">SC</span>
-          <span>
-            <strong>Studio Camila</strong>
-            <small>visto por último hoje às 18:40</small>
-          </span>
-        </div>
-        <ol class="dor-msgs">
-          {msgs.map((m) => (
-            <li class="dor-msg">
-              <p>{m.t}</p>
-              <time>{m.h} <span class="dor-checks" aria-label="entregue, não lida">✓✓</span></time>
-            </li>
-          ))}
-        </ol>
-      </div>
+    <div class="dor-cel">
+      <Image
+        src={celular}
+        alt="WhatsApp do Studio Camila: três mensagens da cliente, às 21:03, 21:20 e 21:47, todas sem resposta"
+        widths={[480, 720, 960, 1240]}
+        sizes="(min-width: 960px) 620px, 120vw"
+        class="dor-cel-img"
+      />
     </div>
   </div>
 </section>
@@ -65,83 +53,20 @@ const msgs = [
     }
   }
 
+  .dor {
+    overflow-x: clip;
+  }
+  /* .dor-cel tem a largura do APARELHO. O PNG (1520 px) tem 268 px de margem transparente
+     para a sombra em cada lado, em volta de um aparelho de 984 px: 268 / 984 = 27,2%. */
   .dor-cel {
     justify-self: center;
-    width: min(340px, 84vw);
-    padding: 10px;
-    border-radius: 54px;
-    background: #0a0a0b;
-    box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1) inset, 0 50px 100px -40px rgb(19 19 22 / 0.55);
-    rotate: -2deg;
+    width: min(440px, 78vw);
   }
-  .dor-tela {
-    aspect-ratio: 390 / 560;
-    border-radius: 44px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    background: #efe7e1;
-    color: #1a1a1d;
-  }
-  .dor-topo {
-    display: flex;
-    align-items: center;
-    gap: 0.7rem;
-    padding: 2.4rem 1.1rem 0.8rem;
-    background: #fff;
-    border-bottom: 1px solid rgb(19 19 22 / 0.08);
-    font-size: 0.95rem;
-    line-height: 1.2;
-  }
-  .dor-topo small {
+  .dor-cel-img {
     display: block;
-    color: #6b6b72;
-    font-size: 0.78rem;
-  }
-  .dor-avatar {
-    display: grid;
-    place-items: center;
-    width: 2.4rem;
-    height: 2.4rem;
-    border-radius: 50%;
-    background: var(--tinta);
-    color: var(--louca);
-    font-weight: 700;
-    font-size: 0.85rem;
-  }
-  .dor-msgs {
-    list-style: none;
-    margin: 0;
-    padding: 1.2rem 0.8rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    gap: 0.45rem;
-  }
-  .dor-msg {
-    align-self: flex-end;
-    max-width: 84%;
-    padding: 0.5rem 0.7rem 0.3rem;
-    border-radius: var(--raio-lg);
-    border-bottom-right-radius: 4px;
-    background: #d9fdd3;
-    font-size: 0.9rem;
-    line-height: 1.38;
-    box-shadow: 0 1px 1px rgb(0 0 0 / 0.06);
-  }
-  .dor-msg p {
-    margin: 0;
-  }
-  .dor-msg time {
-    display: block;
-    text-align: right;
-    font-size: 0.75rem;
-    color: #6b6b72;
-    margin-top: 0.15rem;
-  }
-  .dor-checks {
-    letter-spacing: -0.2em;
-    color: #8a8a90;
+    width: 154.5%;
+    max-width: none;
+    height: auto;
+    margin: -27.2%;
   }
 </style>
