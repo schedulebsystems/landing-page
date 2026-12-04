@@ -2,6 +2,7 @@
 import Base from "@layouts/Base.astro";
 import "@styles/cartela.css";
 import Nav from "../cartela/Nav.astro";
+import Dor from "../cartela/Dor.astro";
 import Hero from "../cartela/Hero.astro";
 import ParaQuem from "../cartela/ParaQuem.astro";
 import Tour from "../cartela/Tour.astro";
@@ -17,7 +18,7 @@ import { FAQS } from "@data/content";
 ---
 <Base
   title="Agenda com IA no WhatsApp para salão, barbearia e estética"
-  description="A IA do Skedoole conversa com suas clientes no WhatsApp, marca, lembra e remarca sozinha. Para barbearia, salão, manicure, lash, sobrancelha, spa dos pés e podologia. 14 dias grátis, sem cartão."
+  description="A Secretária 24h da Skedoole responde suas clientes no WhatsApp, tira dúvida, marca, lembra e remarca sozinha. Para barbearia, salão, manicure, lash, sobrancelha, spa dos pés e podologia. 14 dias grátis, sem cartão."
   bodyClass="cartela"
   canonical="/"
 >
@@ -27,9 +28,10 @@ import { FAQS } from "@data/content";
   <Nav />
   <main id="main">
     <Hero />
+    <Dor />
+    <ConversaIA />
     <Ticker />
     <Tour />
-    <ConversaIA />
     <Rapido />
     <ParaQuem />
     <Junto />

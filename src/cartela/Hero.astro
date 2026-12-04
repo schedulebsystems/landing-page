@@ -10,14 +10,14 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
     <div class="hero-texto">
       <h1 id="hero-titulo" class="hero-titulo">Enquanto você atende, a IA marca a próxima.</h1>
       <p class="c-lead hero-lead">
-        Agenda, clientes, equipe e caixa num lugar só. E uma IA no WhatsApp que marca, lembra e
-        remarca enquanto você atende, até de madrugada.
+        Cliente sem resposta marca com o concorrente. A Secretária 24h responde, tira dúvida e marca
+        no seu WhatsApp, até de madrugada. Agenda, equipe e caixa vêm junto.
       </p>
       <div class="hero-acoes">
         <a class="c-btn c-btn-laranja" href={criarConta} data-cta="hero-criar-conta">Criar conta grátis</a>
         <a class="c-link" href="#preco">Ver quanto custa</a>
       </div>
-      <p class="c-fino hero-fino">14 dias com a IA ligada. Não pede cartão.</p>
+      <p class="c-fino hero-fino">14 dias com a Secretária 24h ligada. Não pede cartão.</p>
     </div>
 
     <div class="hero-visual">
@@ -43,8 +43,8 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
         <div class="notif-digitando" data-digitando hidden aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="notif notif-ia" data-msg-ia>
           <div class="notif-corpo">
-            <p class="notif-topo"><strong>Secretária IA</strong><time data-hora>agora</time></p>
-            <p class="notif-txt" data-txt>Marquei terça às 9h, Ana! Te lembro na véspera.</p>
+            <p class="notif-topo"><strong>Secretária 24h</strong><time data-hora>agora</time></p>
+            <p class="notif-txt" data-txt>Marquei terça às 9h, Ana! Te lembro antes do horário.</p>
           </div>
           <span class="notif-checks" aria-label="lida">✓✓</span>
         </div>
@@ -414,7 +414,7 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
           reanimar(msgCliente);
           const responder = () => {
             digitando.hidden = true;
-            campo(msgIa, "txt").textContent = `Marquei ${s} ${d} às ${hora}h, ${cliente}! Te lembro na véspera.`;
+            campo(msgIa, "txt").textContent = `Marquei ${s} ${d} às ${hora}h, ${cliente}! Te lembro antes do horário.`;
             campo(msgIa, "hora").textContent = relogio();
             msgIa.hidden = false;
             reanimar(msgIa);

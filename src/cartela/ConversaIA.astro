@@ -24,22 +24,22 @@ const relogio = (i: number) => {
 <section id="ia" class="c-sec c-sec-escura ia c-abre" aria-labelledby="ia-titulo">
   <div class="c-wrap ia-grid">
     <div class="ia-texto">
-      <h2 id="ia-titulo" class="c-h2" data-revela>23h12 de uma quinta. A IA atendeu.</h2>
+      <h2 id="ia-titulo" class="c-h2" data-revela>23h12 de uma quinta. A Secretária 24h atendeu.</h2>
       <p class="c-lead ia-lead" data-sobe>
-        Esta conversa não foi escrita por ninguém. É a Secretária do Skedoole respondendo uma
+        Esta conversa não foi escrita por ninguém. É a Secretária 24h da Skedoole respondendo uma
         cliente do salão de exemplo: ela consulta a agenda, diz o preço, marca o horário e manda o link pra cliente confirmar ou remarcar.
       </p>
       {ag && (
         <p class="ia-resultado" data-resultado hidden>
           <span class="ia-resultado-ok">Marcado pela IA</span>
           <strong>{ag.servico}</strong> com {primeiroNome(ag.profissional)}, {dia} às {hora}.
-          Já aparece na agenda da {primeiroNome(ag.profissional)} e a cliente recebe o lembrete na véspera.
+          Já aparece na agenda da {primeiroNome(ag.profissional)} e a cliente recebe um lembrete antes do horário.
         </p>
       )}
       <button type="button" class="ia-repetir" data-repetir hidden>Ver a conversa de novo</button>
     </div>
 
-    <div class="ia-cel" aria-label="Conversa no WhatsApp entre uma cliente e a IA do salão">
+    <div class="ia-cel" aria-label="Conversa no WhatsApp entre uma cliente e a Secretária 24h do salão">
       <div class="ia-tela">
         <div class="ia-topo">
           <span class="ia-avatar" aria-hidden="true">SC</span>
