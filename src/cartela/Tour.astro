@@ -14,8 +14,8 @@ const img = (nome: string) => arquivos[`../assets/tour/${nome}.png`]?.default;
 const TEXTOS: Record<string, { titulo: string; texto: string; menu?: string }> = {
   meudia: { titulo: "Meu dia", texto: "A agenda de hoje numa linha do tempo: quem está na cadeira, o que falta cobrar e as brechas que ainda dá pra encaixar.", menu: "Meu dia" },
   semana: { titulo: "Semana", texto: "Quanto de cada dia já está ocupado e quanto ainda vai entrar na semana.", menu: "Semana" },
-  whatsapp: { titulo: "Secretária no WhatsApp", texto: "A IA atende sozinha. Quando precisa de você, a conversa cai aqui com o motivo, e você responde quando puder.", menu: "Secretária no WhatsApp" },
-  chat: { titulo: "Conversa", texto: "Você lê tudo o que a IA já falou, responde por ali mesmo e devolve a conversa pra ela com um toque." },
+  whatsapp: { titulo: "Secretária no WhatsApp", texto: "A Secretária 24h atende sozinha. Quando precisa de você, a conversa cai aqui com o motivo, e você responde quando puder.", menu: "Secretária no WhatsApp" },
+  chat: { titulo: "Conversa", texto: "Você lê tudo o que a Secretária 24h já falou, responde por ali mesmo e devolve a conversa pra ela com um toque." },
   clientes: { titulo: "Clientes", texto: "Quem está na hora de voltar e quem faz aniversário, cada um com o botão de chamar no WhatsApp.", menu: "Clientes" },
   ficha: { titulo: "Ficha do cliente", texto: "Quanto já gastou, de quanto em quanto tempo volta, o que costuma fazer e o próximo passo sugerido.", menu: "Ficha do cliente" },
   caixa: { titulo: "Caixa", texto: "As entradas do dia separadas por Pix, cartão e dinheiro. O que é pago no atendimento já cai aqui.", menu: "Caixa" },
@@ -36,7 +36,7 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
     <div class="tour-cabeca">
       <h2 id="tour-titulo" class="c-h2" data-revela>Dá uma volta no sistema.</h2>
       <p class="c-lead tour-lead" data-sobe>
-        São as telas de verdade do Skedoole, num salão de exemplo. Toque nos botões dentro do celular
+        São as telas de verdade da Skedoole, num salão de exemplo. Toque nos botões dentro do celular
         pra navegar, do jeito que você usaria.
       </p>
     </div>

@@ -44,7 +44,7 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
         <div class="notif notif-ia" data-msg-ia>
           <div class="notif-corpo">
             <p class="notif-topo"><strong>Secretária 24h</strong><time data-hora>agora</time></p>
-            <p class="notif-txt" data-txt>Marquei terça às 9h, Ana! Te lembro antes do horário.</p>
+            <p class="notif-txt" data-txt>Marquei terça às 9h, Ana! Te aviso antes, tá?</p>
           </div>
           <span class="notif-checks" aria-label="lida">✓✓</span>
         </div>
@@ -333,7 +333,8 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
       position: absolute;
       margin: 0;
       min-height: 0;
-      left: -3%;
+      /* sem encostar na vírgula de "atende," do título */
+      left: 3%;
       top: -1%;
     }
     .hero-rodape {
@@ -414,7 +415,7 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
           reanimar(msgCliente);
           const responder = () => {
             digitando.hidden = true;
-            campo(msgIa, "txt").textContent = `Marquei ${s} ${d} às ${hora}h, ${cliente}! Te lembro antes do horário.`;
+            campo(msgIa, "txt").textContent = `Marquei ${s} ${d} às ${hora}h, ${cliente}! Te aviso antes, tá?`;
             campo(msgIa, "hora").textContent = relogio();
             msgIa.hidden = false;
             reanimar(msgIa);
