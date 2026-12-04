@@ -126,18 +126,35 @@ export const SERVICOS = [
   { nome: "Podologia", cor: COR.verde, publico: "todos" },
   { nome: "Esmaltação", cor: COR.amora, publico: "ela" },
 ] as const;
+// Cada nome aparece no máximo uma vez na agenda (30 horários): listas maiores que a grade.
 const CLIENTES_ELA = [
   "Ana", "Bia", "Júlia", "Carla", "Mari", "Paula", "Gabi", "Nina", "Thaís", "Vivi",
   "Sofia", "Lia", "Rita", "Tati", "Malu", "Iara", "Bel", "Clara", "Lara", "Duda",
+  "Lívia", "Manu", "Cris", "Helô", "Jô", "Nanda", "Bruna", "Lari", "Rosa", "Ceci",
+  "Aline", "Kátia",
 ];
-const CLIENTES_ELE = ["Rafa", "Léo", "Bruno", "Caio", "Hugo", "Zeca", "Diego", "Théo"];
-/** Escolhe um nome que combina com o público do serviço (determinístico pelo índice da peça). */
-export function clientePara(publico: (typeof SERVICOS)[number]["publico"], i: number) {
+const CLIENTES_ELE = [
+  "Rafa", "Léo", "Bruno", "Caio", "Hugo", "Zeca", "Diego", "Théo",
+  "Pedro", "Gui", "Tito", "Vini", "André", "Lucas", "Davi", "Igor",
+];
+/**
+ * Escolhe um nome que combina com o público do serviço e que ainda não foi usado
+ * (determinístico pelo índice da peça).
+ */
+export function clientePara(publico: (typeof SERVICOS)[number]["publico"], i: number, usados: Set<string>) {
   const lista =
     publico === "ela" ? CLIENTES_ELA
     : publico === "ele" ? CLIENTES_ELE
     : i % 3 === 0 ? CLIENTES_ELE : CLIENTES_ELA;
-  return lista[(i * 7) % lista.length];
+  const inicio = (i * 7) % lista.length;
+  for (let k = 0; k < lista.length; k++) {
+    const nome = lista[(inicio + k) % lista.length];
+    if (!usados.has(nome)) {
+      usados.add(nome);
+      return nome;
+    }
+  }
+  return lista[inicio];
 }
 
 export interface Slot {
@@ -351,11 +368,12 @@ export function agenda(opts: { prefill?: number[] } = {}) {
   atlas.height = Math.ceil(n / AC) * CH;
   const ag = atlas.getContext("2d")!;
   const info: { servico: string; cliente: string; cor: number }[] = [];
+  const usados = new Set<string>();
   for (let i = 0; i < n; i++) {
     const col = Math.floor(i / rows);
     const row = i % rows;
     const sv = SERVICOS[(col * 7 + row * 3) % SERVICOS.length];
-    const cliente = clientePara(sv.publico, i);
+    const cliente = clientePara(sv.publico, i, usados);
     info.push({ servico: sv.nome, cliente, cor: sv.cor });
     const claro = !([COR.tinta, COR.amora, COR.laranja] as number[]).includes(sv.cor);
     const cx = (i % AC) * CW;
