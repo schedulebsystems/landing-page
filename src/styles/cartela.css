@@ -353,10 +353,13 @@ body.cartela::after {
   }
 }
 
-/* hero: luz atrás da agenda + pontos */
+/* hero "noite": a Secretária 24h trabalha de madrugada. Fundo escuro, luz laranja atrás da
+   agenda, grade de pontos e uma varredura lenta (tecnologia, sem clichê de circuito). */
 body.cartela .hero {
   position: relative;
   isolation: isolate;
+  background: #0d0d10;
+  color: var(--louca);
 }
 body.cartela .hero::before {
   content: "";
@@ -365,10 +368,10 @@ body.cartela .hero::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(34% 40% at 78% 42%, rgb(255 180 143 / 0.6), transparent 70%),
-    radial-gradient(26% 30% at 92% 78%, rgb(255 211 184 / 0.7), transparent 70%),
-    radial-gradient(22% 26% at 60% 20%, rgb(255 90 36 / 0.16), transparent 70%),
-    radial-gradient(40% 50% at 5% 10%, rgb(255 255 255 / 0.7), transparent 70%);
+    radial-gradient(36% 44% at 76% 48%, rgb(255 90 36 / 0.5), transparent 70%),
+    radial-gradient(26% 32% at 96% 86%, rgb(217 69 21 / 0.55), transparent 70%),
+    radial-gradient(30% 36% at 6% 0%, rgb(255 180 143 / 0.12), transparent 70%);
+  filter: blur(24px);
 }
 body.cartela .hero::after {
   content: "";
@@ -376,22 +379,77 @@ body.cartela .hero::after {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: radial-gradient(rgb(19 19 22 / 0.12) 1px, transparent 1.4px);
-  background-size: 24px 24px;
-  mask-image: radial-gradient(45% 55% at 75% 50%, #000 10%, transparent 80%);
-  -webkit-mask-image: radial-gradient(45% 55% at 75% 50%, #000 10%, transparent 80%);
+  background-image:
+    linear-gradient(180deg, transparent 0 46%, rgb(255 140 90 / 0.07) 50%, transparent 54% 100%),
+    radial-gradient(rgb(250 250 248 / 0.13) 1px, transparent 1.4px);
+  background-size: 100% 220%, 24px 24px;
+  background-position: 0 100%, 0 0;
+  mask-image: radial-gradient(55% 65% at 72% 50%, #000 10%, transparent 80%);
+  -webkit-mask-image: radial-gradient(55% 65% at 72% 50%, #000 10%, transparent 80%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  body.cartela .hero::after {
+    animation: hero-varre 7s linear infinite;
+  }
+}
+@keyframes hero-varre {
+  from {
+    background-position: 0 100%, 0 0;
+  }
+  to {
+    background-position: 0 0%, 0 0;
+  }
 }
 @media (max-width: 959px) {
   body.cartela .hero::before {
     background:
-      radial-gradient(60% 30% at 70% 72%, rgb(255 180 143 / 0.55), transparent 70%),
-      radial-gradient(45% 22% at 20% 88%, rgb(255 211 184 / 0.7), transparent 70%),
-      radial-gradient(50% 20% at 90% 10%, rgb(255 90 36 / 0.12), transparent 70%);
+      radial-gradient(60% 30% at 70% 74%, rgb(255 90 36 / 0.45), transparent 70%),
+      radial-gradient(45% 22% at 15% 92%, rgb(217 69 21 / 0.45), transparent 70%),
+      radial-gradient(50% 20% at 90% 8%, rgb(255 180 143 / 0.1), transparent 70%);
   }
   body.cartela .hero::after {
     mask-image: radial-gradient(70% 35% at 50% 75%, #000 10%, transparent 80%);
     -webkit-mask-image: radial-gradient(70% 35% at 50% 75%, #000 10%, transparent 80%);
   }
+}
+body.cartela .hero .c-lead {
+  color: rgb(250 250 248 / 0.74);
+}
+body.cartela .hero .c-fino {
+  color: rgb(250 250 248 / 0.58);
+}
+body.cartela .hero .c-link {
+  color: var(--louca);
+  text-decoration-color: rgb(250 250 248 / 0.4);
+}
+body.cartela .hero .c-link:hover {
+  text-decoration-color: var(--louca);
+}
+body.cartela .hero :focus-visible {
+  outline-color: var(--louca);
+}
+
+/* menu escuro enquanto está sobre o hero (Nav.astro liga data-escuro) */
+.c-nav[data-escuro] {
+  background: rgb(13 13 16 / 0.72);
+  border-bottom-color: rgb(250 250 248 / 0.06);
+}
+.c-nav[data-escuro] .c-nav-links a,
+.c-nav[data-escuro] .c-nav-entrar {
+  color: rgb(250 250 248 / 0.78);
+}
+.c-nav[data-escuro] .c-nav-links a:hover,
+.c-nav[data-escuro] .c-nav-entrar:hover {
+  color: var(--louca);
+}
+.c-logo-escuro {
+  display: none;
+}
+.c-nav[data-escuro] .c-logo-claro {
+  display: none;
+}
+.c-nav[data-escuro] .c-logo-escuro {
+  display: block;
 }
 
 /* ------------------------------------------------------------ movimento

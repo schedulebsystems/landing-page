@@ -110,24 +110,35 @@ export const DATAS = [24, 25, 26, 27, 28];
 export const HOJE = 1;
 export const HORAS = [9, 10, 11, 13, 14, 15];
 
-/** Serviços que aparecem nas peças: nome curto + cor da laca (uma cor por família). */
+/**
+ * Serviços que aparecem nas peças: nome curto + cor da laca (uma cor por família) + público,
+ * para a peça nunca juntar serviço e nome que não combinam (ex.: alongamento de unha com "Hugo").
+ */
 export const SERVICOS = [
-  { nome: "Pé e mão", cor: COR.amora },
-  { nome: "Corte", cor: COR.tinta },
-  { nome: "Lash lift", cor: COR.azul },
-  { nome: "Sobrancelha", cor: COR.nude },
-  { nome: "Spa dos pés", cor: COR.verde },
-  { nome: "Escova", cor: COR.amora },
-  { nome: "Barba", cor: COR.tinta },
-  { nome: "Alongamento", cor: COR.azul },
-  { nome: "Podologia", cor: COR.verde },
-  { nome: "Esmaltação", cor: COR.amora },
+  { nome: "Pé e mão", cor: COR.amora, publico: "ela" },
+  { nome: "Corte", cor: COR.tinta, publico: "todos" },
+  { nome: "Lash lift", cor: COR.azul, publico: "ela" },
+  { nome: "Sobrancelha", cor: COR.nude, publico: "todos" },
+  { nome: "Spa dos pés", cor: COR.verde, publico: "todos" },
+  { nome: "Escova", cor: COR.amora, publico: "ela" },
+  { nome: "Barba", cor: COR.tinta, publico: "ele" },
+  { nome: "Alongamento", cor: COR.azul, publico: "ela" },
+  { nome: "Podologia", cor: COR.verde, publico: "todos" },
+  { nome: "Esmaltação", cor: COR.amora, publico: "ela" },
 ] as const;
-export const CLIENTES = [
-  "Ana", "Rafa", "Bia", "Júlia", "Carla", "Duda", "Léo", "Mari", "Paula", "Gabi",
-  "Nina", "Lu", "Bruno", "Thaís", "Vivi", "Sofia", "Caio", "Lia", "Fê", "Rita",
-  "Jô", "Tati", "Malu", "Dani", "Iara", "Bel", "Clara", "Hugo", "Lara", "Zeca",
+const CLIENTES_ELA = [
+  "Ana", "Bia", "Júlia", "Carla", "Mari", "Paula", "Gabi", "Nina", "Thaís", "Vivi",
+  "Sofia", "Lia", "Rita", "Tati", "Malu", "Iara", "Bel", "Clara", "Lara", "Duda",
 ];
+const CLIENTES_ELE = ["Rafa", "Léo", "Bruno", "Caio", "Hugo", "Zeca", "Diego", "Théo"];
+/** Escolhe um nome que combina com o público do serviço (determinístico pelo índice da peça). */
+export function clientePara(publico: (typeof SERVICOS)[number]["publico"], i: number) {
+  const lista =
+    publico === "ela" ? CLIENTES_ELA
+    : publico === "ele" ? CLIENTES_ELE
+    : i % 3 === 0 ? CLIENTES_ELE : CLIENTES_ELA;
+  return lista[(i * 7) % lista.length];
+}
 
 export interface Slot {
   col: number;
@@ -344,7 +355,7 @@ export function agenda(opts: { prefill?: number[] } = {}) {
     const col = Math.floor(i / rows);
     const row = i % rows;
     const sv = SERVICOS[(col * 7 + row * 3) % SERVICOS.length];
-    const cliente = CLIENTES[(i * 11) % CLIENTES.length];
+    const cliente = clientePara(sv.publico, i);
     info.push({ servico: sv.nome, cliente, cor: sv.cor });
     const claro = !([COR.tinta, COR.amora, COR.laranja] as number[]).includes(sv.cor);
     const cx = (i % AC) * CW;

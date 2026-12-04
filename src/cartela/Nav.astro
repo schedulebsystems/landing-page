@@ -12,7 +12,8 @@ const links = [
 <header class="c-nav" data-nav>
   <div class="c-wrap c-nav-in">
     <a href="/" class="c-marca" aria-label="Skedoole, início">
-      <img src="/logo-skedoole/skedoole-olhos-tinta.svg" alt="Skedoole" width="383" height="73" class="c-logo" />
+      <img src="/logo-skedoole/skedoole-olhos-tinta.svg" alt="Skedoole" width="383" height="73" class="c-logo c-logo-claro" />
+      <img src="/logo-skedoole/skedoole-olhos-branco.svg" alt="" width="383" height="73" class="c-logo c-logo-escuro" />
     </a>
     <nav class="c-nav-links" aria-label="Seções">
       {links.map((l) => <a href={l.href}>{l.label}</a>)}
@@ -27,7 +28,12 @@ const links = [
 <script>
   const nav = document.querySelector<HTMLElement>("[data-nav]");
   if (nav) {
-    const marcar = () => nav.toggleAttribute("data-scrolled", window.scrollY > 8);
+    const hero = document.querySelector<HTMLElement>(".hero");
+    const marcar = () => {
+      nav.toggleAttribute("data-scrolled", window.scrollY > 8);
+      // escuro enquanto o hero (noite) está atrás do menu
+      nav.toggleAttribute("data-escuro", !!hero && hero.getBoundingClientRect().bottom > nav.offsetHeight);
+    };
     marcar();
     window.addEventListener("scroll", marcar, { passive: true });
   }

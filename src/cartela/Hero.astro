@@ -8,6 +8,13 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
 <section class="hero" aria-labelledby="hero-titulo">
   <div class="c-wrap hero-grid">
     <div class="hero-texto">
+      <p class="hero-status">
+        <svg class="hero-olhos" viewBox="0 0 212 100" aria-hidden="true">
+          <g class="hero-olho"><circle cx="50" cy="50" r="37" /><circle class="hero-pupila" cx="57" cy="43" r="14" /></g>
+          <g class="hero-olho"><circle cx="162" cy="50" r="37" /><circle class="hero-pupila" cx="169" cy="43" r="14" /></g>
+        </svg>
+        <span>Secretária 24h <strong>online agora</strong></span>
+      </p>
       <h1 id="hero-titulo" class="hero-titulo">Enquanto você atende, a IA marca a próxima.</h1>
       <p class="c-lead hero-lead">
         Cliente sem resposta marca com o concorrente. A Secretária 24h responde, tira dúvida e marca
@@ -61,13 +68,67 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
 
 <style>
   .hero {
-    padding-top: clamp(1.75rem, 0.5rem + 5vw, 5.5rem);
+    /* sobe por trás do menu (4.25rem), que fica escuro e translúcido sobre a noite */
+    margin-top: -4.25rem;
+    padding-top: calc(4.25rem + clamp(1.75rem, 0.5rem + 5vw, 5rem));
     padding-bottom: clamp(3rem, 2rem + 4vw, 6rem);
     overflow: hidden;
   }
   .hero-grid {
     display: grid;
     gap: 2.5rem;
+  }
+  .hero-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 1.4rem;
+    padding: 0.45rem 0.9rem 0.45rem 0.6rem;
+    border-radius: 9999px;
+    background: rgb(250 250 248 / 0.06);
+    border: 1px solid rgb(250 250 248 / 0.12);
+    font-size: var(--t-mini);
+    color: rgb(250 250 248 / 0.78);
+  }
+  .hero-status strong {
+    color: var(--louca);
+    font-weight: 700;
+  }
+  .hero-olhos {
+    width: 2.6rem;
+    height: auto;
+    overflow: visible;
+  }
+  .hero-olho circle:first-child {
+    fill: none;
+    stroke: var(--louca);
+    stroke-width: 26;
+  }
+  .hero-pupila {
+    fill: var(--laranja);
+  }
+  .hero-olho {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-pupila {
+      animation: hero-olhar 6s ease-in-out infinite;
+    }
+    .hero-olho {
+      animation: hero-piscar 6s ease-in-out infinite;
+    }
+  }
+  /* olha pro lado, pra baixo (a agenda) e volta; pisca uma vez por ciclo */
+  @keyframes hero-olhar {
+    0%, 18% { transform: translate(0, 0); }
+    26%, 44% { transform: translate(3px, 9px); }
+    52%, 70% { transform: translate(-13px, 2px); }
+    78%, 100% { transform: translate(0, 0); }
+  }
+  @keyframes hero-piscar {
+    0%, 86%, 92%, 100% { transform: scaleY(1); }
+    89% { transform: scaleY(0.08); }
   }
   .hero-titulo {
     font-size: var(--t-display);
@@ -196,7 +257,11 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
   .notif-ia {
     justify-self: end;
     position: relative;
-    background: var(--tinta);
+    /* borda em degradê que gira: a resposta é da IA */
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(#141418, #141418) padding-box,
+      conic-gradient(from var(--giro, 0deg), #ff5a24, #ffb48f, #ff5a24 40%, rgb(255 90 36 / 0.15) 60%, #ff5a24) border-box;
     color: var(--louca);
     border-bottom-right-radius: 6px;
     padding-right: 2.2rem;
@@ -285,6 +350,21 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
       opacity: 1;
     }
   }
+  @property --giro {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .notif-ia {
+      animation: notif-entra 0.42s cubic-bezier(0.2, 0.9, 0.25, 1.15) both, notif-giro 4s linear infinite;
+    }
+  }
+  @keyframes notif-giro {
+    to {
+      --giro: 360deg;
+    }
+  }
   @keyframes notif-entra {
     from {
       opacity: 0;
@@ -306,7 +386,7 @@ const criarConta = `${SITE.appUrl}/criar-conta`;
     padding: 0;
     font: inherit;
     font-size: var(--t-mini);
-    color: var(--tinta-2);
+    color: rgb(250 250 248 / 0.72);
     text-decoration: underline;
     text-decoration-style: dotted;
     text-underline-offset: 0.25em;
