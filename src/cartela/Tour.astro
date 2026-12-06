@@ -385,34 +385,6 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
       z-index: 10;
       width: min(216px, 58vw);
     }
-    /* doca: faixa inteira atrás do celular que apaga o texto que passa por baixo */
-    .tour-cel::before {
-      content: "";
-      position: absolute;
-      top: -0.75rem;
-      bottom: -2.75rem;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100vw;
-      background: linear-gradient(
-        to bottom,
-        var(--louca) 0%,
-        var(--louca) calc(100% - 4rem),
-        transparent 100%
-      );
-      pointer-events: none;
-      z-index: -1;
-    }
-    .tour-cel::after {
-      content: "";
-      position: absolute;
-      top: calc(100% - 0.5rem);
-      left: -12%;
-      right: -12%;
-      height: 2.5rem;
-      background: linear-gradient(var(--louca), transparent);
-      pointer-events: none;
-    }
     .tour-passos {
       margin-top: 1.5rem;
     }
@@ -446,6 +418,8 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
     const chips = Array.from(raiz.querySelectorAll<HTMLButtonElement>(".tour-chip"));
     const dots = Array.from(raiz.querySelectorAll<HTMLElement>(".tour-dot"));
     const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // topo real do conteúdo de cada passo (a caixa é maior que o texto)
+    const blocos = passos.map((p) => p.firstElementChild as HTMLElement);
     let atual = "";
 
     const ativar = (id: string) => {
@@ -498,6 +472,22 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
         }
       }
       if (melhor) ativar(melhor.dataset.passo!);
+      if (!noMobile()) {
+        for (const p of passos) p.style.opacity = "";
+        return;
+      }
+      // no mobile o texto que sobe em direção ao celular apaga por opacidade
+      // (nada é pintado por cima; a borda do celular nunca corta uma linha)
+      const fb = cel.getBoundingClientRect().bottom;
+      const zona = fb * 0.16;
+      for (let i = 0; i < passos.length; i++) {
+        const p = passos[i];
+        const topo = blocos[i].getBoundingClientRect().top;
+        const base = p.dataset.passo === atual ? 1 : 0.25;
+        const sobre = fb - topo;
+        const op = sobre <= 0 ? base : Math.max(base * (1 - sobre / zona), 0.05);
+        p.style.opacity = op.toFixed(3);
+      }
     };
     addEventListener(
       "scroll",
@@ -507,6 +497,10 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
       },
       { passive: true }
     );
+    addEventListener("resize", () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(aoRolar);
+    });
     aoRolar();
   }
 </script>
