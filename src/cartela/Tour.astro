@@ -52,7 +52,7 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
       </nav>
       <ol class="tour-passos">
         {passos.map((t, i) => (
-          <li class="tour-passo" data-passo={t.id}>
+          <li class="tour-passo" data-passo={t.id} data-ativo={i === 0 ? "" : undefined}>
             <p class="tour-passo-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</p>
             <h3 class="tour-passo-titulo">{TEXTOS[t.id].titulo}</h3>
             <p class="tour-passo-texto">{TEXTOS[t.id].texto}</p>
@@ -446,7 +446,7 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
     const chips = Array.from(raiz.querySelectorAll<HTMLButtonElement>(".tour-chip"));
     const dots = Array.from(raiz.querySelectorAll<HTMLElement>(".tour-dot"));
     const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let atual = ordem[0];
+    let atual = "";
 
     const ativar = (id: string) => {
       if (id === atual || !ordem.includes(id)) return;
@@ -457,10 +457,25 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
       dots.forEach((d) => d.toggleAttribute("data-ativo", d.dataset.dot === id));
     };
 
+    // referência de leitura: desktop = meio da viewport; mobile = meio da faixa
+    // livre abaixo do celular (o texto legível fica lá, não no meio da tela)
+    const noMobile = () => matchMedia("(max-width: 959.98px)").matches;
+    const refY = () => {
+      if (!noMobile()) return innerHeight / 2;
+      const r = cel.getBoundingClientRect();
+      return (Math.max(r.bottom, innerHeight * 0.55) + innerHeight) / 2;
+    };
+
     const ir = (id: string) => {
       const alvo = passos.find((p) => p.dataset.passo === id);
       if (!alvo) return;
-      alvo.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "center" });
+      const comportamento: ScrollBehavior = reduz ? "auto" : "smooth";
+      if (!noMobile()) {
+        alvo.scrollIntoView({ behavior: comportamento, block: "center" });
+        return;
+      }
+      const r = alvo.getBoundingClientRect();
+      window.scrollTo({ top: scrollY + r.top + r.height / 2 - refY(), behavior: comportamento });
     };
 
     raiz.addEventListener("click", (e) => {
@@ -468,10 +483,10 @@ const rotuloDe = (id: string) => TEXTOS[id]?.titulo ?? id;
       if (alvo) ir(alvo.dataset.ir!);
     });
 
-    // o passo cujo centro está mais perto do meio da viewport manda na tela
+    // o passo cujo centro está mais perto da referência de leitura manda na tela
     let raf = 0;
     const aoRolar = () => {
-      const meio = innerHeight / 2;
+      const meio = refY();
       let melhor: HTMLElement | null = null;
       let dist = Infinity;
       for (const p of passos) {
