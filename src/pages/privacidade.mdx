@@ -2,7 +2,7 @@
 layout: ../layouts/Legal.astro
 title: Política de Privacidade
 description: Como o Skedoole coleta, usa, compartilha e protege dados pessoais de assinantes, equipes, clientes finais e visitantes, conforme a LGPD.
-atualizado: 1º de dezembro de 2026
+atualizado: 12 de dezembro de 2026
 canonical: /privacidade
 ---
 import { SITE } from "@config/site";
@@ -36,6 +36,7 @@ O papel do Skedoole muda conforme o dado:
 ### Clientes finais
 
 - Identificação e contato: nome, celular, e-mail e, quando informados, CPF e data de nascimento.
+- Endereço do local do serviço (CEP, logradouro, número, complemento, bairro, cidade, UF e coordenadas aproximadas quando compartilhadas) em atendimentos em domicílio / prestação de serviços.
 - Agendamentos, atendimentos, pagamentos registrados, pacotes e planos de clube.
 - Observações e campos registrados pelo negócio.
 - Mensagens trocadas pelo WhatsApp com o negócio e com a Secretária 24h.
@@ -61,6 +62,8 @@ O papel do Skedoole muda conforme o dado:
 
 Quando o negócio liga a Secretária 24h, as mensagens recebidas no WhatsApp do negócio e as informações necessárias para responder (serviços, horários, agendamentos do cliente) são enviadas a um modelo de inteligência artificial do Google (Gemini) para gerar a resposta. Usamos o mesmo tipo de serviço no nosso atendimento de suporte. A IA não toma decisões que produzam efeitos jurídicos sobre você: ela agenda, remarca ou cancela horários a pedido do próprio cliente, e o negócio pode assumir a conversa a qualquer momento.
 
+Para negócios de prestação de serviços, o profissional também pode ditar detalhes técnicos e quilometragem da Ordem de Serviço por áudio; o áudio é processado pelo Google Gemini exclusivamente para transcrição e organização do texto da OS e descartado imediatamente após o processamento.
+
 ## 5. Com quem compartilhamos
 
 Não vendemos dados pessoais e não usamos os clientes de um negócio em campanhas nossas ou de outros negócios. Compartilhamos dados apenas com prestadores necessários para o funcionamento do serviço (suboperadores):
@@ -68,6 +71,7 @@ Não vendemos dados pessoais e não usamos os clientes de um negócio em campanh
 | Prestador | Para quê |
 |---|---|
 | Asaas | Cobrança da assinatura do Skedoole |
+| BrasilAPI | Consulta pública de CEP e coordenadas aproximadas para cálculo de deslocamento em serviços em domicílio |
 | Google | Login com Google e IA (Gemini) |
 | Cloudflare | Armazenamento de arquivos e imagens |
 | Provedores de hospedagem em nuvem | Servidores da Plataforma e do banco de dados |
