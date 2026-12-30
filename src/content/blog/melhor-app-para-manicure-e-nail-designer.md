@@ -51,7 +51,9 @@ Manutenção de unhas é recorrente (em geral a cada 15 a 25 dias). Ter o histó
 
 ## Vale a pena para quem atende sozinha ou em esmalteria?
 
-Sim, nos dois cenários. Na **Skedoole**, o valor começa em **R$ 59,90/mês para 1 profissional** (ideal para manicure/nail designer solo), **R$ 99,80/mês para 2 profissionais** e **R$ 139,70/mês para 3 profissionais** — já com vitrine, lembretes, sinal via Pix e a Secretária 24h no WhatsApp inclusa.
+Sim, nos dois cenários. Na **Skedoole**, o valor começa em **R$ 59,90/mês para 1 profissional** (ideal para manicure/nail designer solo), **R$ 99,80/mês para 2 profissionais** e **R$ 139,70/mês para 3 profissionais** — já com vitrine, lembretes, sinal via Pix e a Secretária 24h no WhatsApp oficial da Meta inclusa na mensalidade.
+
+> **Transparência sobre tarifas da Meta:** se você conectar o WhatsApp oficial da Meta, paga direto à Meta cerca de R$ 0,035 por aviso automático (confirmação/lembrete) e conta com 1.000 mensagens de texto grátis/mês da Meta para respostas da Secretária e avisos na janela de 24h (depois delas, a Meta cobra cada uma). O que você digita no celular segue grátis. Se preferir não conectar, usa o link da bio e envia avisos à mão a R$ 0.
 
 Veja também:
 - [Página da Skedoole para Manicure, Nail Designer e Esmalteria](/unhas)

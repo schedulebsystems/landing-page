@@ -31,7 +31,7 @@ Outro erro clássico: ligar para confirmar no dia. Funciona? Quando funciona. Ma
 
 O cliente já usa WhatsApp o dia todo. Um lembrete chegando 24h antes, com o nome do barbeiro e um botão Confirmar/Remarcar, tem taxa de leitura perto de 98%. A partir daí, ele mesmo cuida de remarcar se precisar.
 
-O ponto crucial: o lembrete precisa ser **automático**. Se o barbeiro lembrar de mandar manual, ele esquece. O sistema tem que disparar sozinho, a partir da agenda — é assim que a Skedoole faz, sem o barbeador tocar no botão.
+O ponto crucial: o lembrete precisa ser **automático**. Se o barbeiro lembrar de mandar manual, ele esquece. Na Skedoole, os envios automáticos usam o **WhatsApp oficial da Meta** (cerca de R$ 0,035 por aviso pagos direto à Meta — ex.: 10 atendimentos/dia ≈ R$ 18/mês em 26 dias; ou R$ 0 de tarifa no modo sem conectar, com a mensagem pronta para você enviar à mão).
 
 ### 2. Janela de 2h para remarcar
 

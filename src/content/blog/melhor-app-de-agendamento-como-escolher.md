@@ -13,7 +13,7 @@ faqs:
   - q: "Vale a pena pagar comissão por agendamento em plataformas de vitrine aberta?"
     a: "A comissão pode ajudar apenas na captação inicial de clientes desconhecidos, mas costuma pesar muito na margem de quem já tem carteira fiel no Instagram e no bairro. Com link próprio e vitrine pública, o cliente continua sendo seu."
   - q: "Quanto custa um app de agendamento com IA no WhatsApp?"
-    a: "Na Skedoole, o plano começa em R$ 59,90/mês para 1 profissional (R$ 39,90 por profissional adicional do 2º ao 5º), com a Secretária 24h no WhatsApp inclusa, sem add-on e sem fidelidade. O teste grátis dura 14 dias, sem pedir cartão."
+    a: "Na Skedoole, o plano começa em R$ 59,90/mês para 1 profissional (R$ 39,90 por profissional adicional do 2º ao 5º), sem add-on pela Secretária 24h na mensalidade e sem fidelidade (14 dias grátis sem cartão). Ao conectar o WhatsApp oficial da Meta, há tarifas diretas da Meta fora da mensalidade: cerca de R$ 0,035 por aviso automático e 1.000 mensagens de texto grátis/mês (onde entram respostas da Secretária e avisos na janela de 24h); depois delas, a Meta cobra cada uma. Sem conectar, o custo de mensagem é R$ 0."
 ---
 
 O **melhor app de agendamento online** para negócios de beleza é aquele que faz o cliente marcar sozinho em poucos segundos, reduz faltas com lembretes automáticos no WhatsApp e não cobra comissão sobre clientes que já são seus. Na prática, para barbearias, salões, manicures, nail designers e clínicas de estética, a combinação de **link de agendamento sem download + Secretária IA 24h no WhatsApp + gestão simples de caixa e comissões** entrega o melhor equilíbrio entre agenda cheia e previsibilidade de lucro.
@@ -34,8 +34,8 @@ Antes de contratar qualquer sistema, vale entender que existem quatro modelos mu
 ### 1. Zero atrito para o cliente final
 Se o cliente precisa baixar aplicativo, confirmar e-mail e lembrar senha, ele fecha a aba e manda um "oi, tem vaga hoje?" no WhatsApp. O link precisa abrir rápido no celular e permitir marcar em poucos toques.
 
-### 2. Atendimento automático no WhatsApp (de verdade)
-Lembrete automático resolve o esquecimento, mas não resolve a cliente que manda mensagem às 22h querendo saber preço de alongamento ou horário para sábado. Uma **Secretária IA integrada à agenda real** responde dúvidas com os seus valores, oferece apenas horários livres e conclui o agendamento na conversa.
+### 2. Atendimento automático no WhatsApp oficial da Meta
+Lembrete automático resolve o esquecimento, mas não resolve a cliente que manda mensagem às 22h querendo saber preço de alongamento ou horário para sábado. Uma **Secretária IA integrada à agenda real** no **WhatsApp oficial da Meta** responde dúvidas com os seus valores, oferece apenas horários livres e conclui o agendamento na conversa — com estabilidade oficial e transparência nas tarifas diretas da Meta (~R$ 0,035 por aviso automático e 1.000 mensagens de texto grátis/mês da Meta para respostas da Secretária e janela de 24h). E quem preferir começar sem conectar continua usando agenda, link e vitrine com avisos manuais a R$ 0.
 
 ### 3. Proteção contra faltas (no-show)
 Horário vazio é prejuízo que não volta. Um bom app combina três defesas:
@@ -68,7 +68,7 @@ A lista de clientes, o histórico de atendimentos e o telefone são o maior ativ
 
 A **Skedoole** foi pensada para negócios brasileiros que atendem com hora marcada e vivem do WhatsApp e do Instagram. Todos os planos já incluem vitrine pública, link de agendamento, lembretes automáticos, **Secretária 24h no WhatsApp**, fila digital, sinal via Pix, clube de assinatura, central de clientes, caixa e comissões.
 
-Os valores são progressivos por profissional que atende clientes: **R$ 59,90/mês para o 1º profissional**, **R$ 39,90/mês do 2º ao 5º**, **R$ 29,90 do 6º ao 10º**, **R$ 24,90 do 11º ao 20º** e **R$ 19,90 a partir do 21º** (1ª unidade inclusa; unidade extra R$ 59,90/mês). No plano anual, você ganha 2 meses grátis.
+Os valores são progressivos por profissional que atende clientes: **R$ 59,90/mês para o 1º profissional**, **R$ 39,90/mês do 2º ao 5º**, **R$ 29,90 do 6º ao 10º**, **R$ 24,90 do 11º ao 20º** e **R$ 19,90 a partir do 21º** (1ª unidade inclusa; unidade extra R$ 59,90/mês). No plano anual, você ganha 2 meses grátis. Ao conectar o WhatsApp oficial da Meta, as tarifas de envio são pagas direto à Meta (cerca de R$ 0,035 por aviso automático; 1.000 mensagens de texto grátis/mês para respostas da Secretária e janela de 24h, sendo que o excedente é cobrado pela Meta e o que você digita no celular continua grátis). Veja os detalhes em [como funciona a Secretária IA no WhatsApp oficial](/blog/secretaria-ia-whatsapp-agendamento-24h).
 
 Veja os detalhes para o seu tipo de negócio: [Barbearia](/barbearia), [Salão de beleza](/salao), [Manicure e nail designer](/unhas) ou [Estética, lash e sobrancelha](/estetica).
 

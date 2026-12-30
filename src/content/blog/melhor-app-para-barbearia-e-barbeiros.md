@@ -54,7 +54,9 @@ Na **Skedoole**, o preço acompanha o tamanho real da equipe (só conta quem ate
 - **3 barbeiros:** R$ 139,70/mês
 - **5 barbeiros:** R$ 219,50/mês
 
-Tudo já vem incluso: Secretária 24h no WhatsApp (1.000 mensagens/profissional/mês), vitrine pública com link próprio, fila digital, clube de assinatura, sinal via Pix, caixa e comissões.
+Tudo já vem incluso na mensalidade: Secretária 24h no WhatsApp oficial da Meta (franquia interna de 1.000 mensagens/profissional/mês), vitrine pública com link próprio, fila digital, clube de assinatura, sinal via Pix, caixa e comissões.
+
+> **Custo do WhatsApp oficial da Meta (fora da mensalidade):** cerca de R$ 0,035 por aviso automático (ex.: 10 atendimentos/dia ≈ R$ 18/mês em 26 dias). Respostas da Secretária e avisos na janela de 24h entram nas 1.000 mensagens de texto grátis/mês da Meta; depois delas, a Meta cobra cada uma. O que você digita no celular continua grátis — e sem conectar, o custo de mensagem é R$ 0 (avisos preparados para envio manual).
 
 Quer aprofundar em cada alavanca da barbearia? Leia também:
 - [Como reduzir no-show em barbearias: o guia prático](/blog/reduzir-no-show-barbearia)

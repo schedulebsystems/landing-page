@@ -32,11 +32,14 @@ Skedoole não tem vínculo com softwares globais de gestão de equipes externas 
 
 ## Recursos detalhados
 
-1. **Secretária IA 24h no WhatsApp:**
-   - Conecta ao número do negócio e responde dúvidas sobre serviços, valores, duração e horários livres.
+1. **Secretária IA 24h no WhatsApp oficial da Meta (coexistência):**
+   - Conecta ao número do negócio pela integração oficial da Meta (login do Facebook + cartão cadastrado na própria conta da Meta; a Skedoole não vê nem guarda o cartão).
+   - Responde dúvidas sobre serviços, valores, duração e horários livres.
    - Agenda, confirma e remarca respeitando exclusivamente a grade real da agenda.
    - Permite pausar a IA e assumir a conversa a qualquer momento; quando não tem certeza, encaminha para atendimento humano.
-   - Inclusa em todos os planos (franquia de 1.000 mensagens por profissional/mês; 300 mensagens no teste grátis de 14 dias).
+   - Inclusa na mensalidade da Skedoole (franquia interna de 1.000 mensagens por profissional/mês; 300 mensagens no teste grátis de 14 dias), sem add-on separado.
+   - O que é digitado no WhatsApp Business no celular continua grátis; listas de transmissão param, mensagens temporárias são desativadas e o WhatsApp no computador desconecta uma vez.
+   - Quem preferir não conectar usa agenda, link, vitrine, caixa e clientes normalmente com avisos manuais a R$ 0.
 
 2. **Agendamento online sem baixar app e vitrine pública:**
    - Cada negócio recebe um endereço próprio (`https://nome-do-negocio.skedoole.com.br`) com identidade visual, capa, logo, catálogo de serviços (com até 3 fotos por serviço), preços (incluindo opção "Sob consulta"), horários de funcionamento, endereço com link para mapas e botão de avaliação no Google.
@@ -95,6 +98,16 @@ Outras condições:
 - **Sem fidelidade:** cancelamento pelo próprio aplicativo, sem multa.
 - **Sem comissão por agendamento:** o negócio não paga percentual por cliente agendado.
 
+## Custos diretos do WhatsApp oficial da Meta (fora da mensalidade)
+
+Essas tarifas só existem se o negócio optar por conectar o WhatsApp oficial da Meta. Sem conectar, o custo de mensagem é **R$ 0**.
+
+- **Aviso automático (confirmação, lembrete e cancelamento):** cerca de **R$ 0,035 cada** (modelo de utilidade no Brasil). Exemplo: **10 atendimentos/dia ≈ R$ 18/mês** (confirmação + lembrete, 26 dias).
+- **Janela de 24h:** se a cliente falou com o negócio nas últimas 24h, o aviso sai como mensagem de texto e entra nas **1.000 mensagens de texto grátis por mês** por número da Meta.
+- **Respostas da Secretária IA e mensagens enviadas pelo Skedoole:** contam nessas **1.000 grátis/mês**; depois delas, a Meta cobra cada uma.
+- **Mensagens digitadas no celular (WhatsApp Business em coexistência):** continuam **grátis**, sem limite, pois não passam pela API.
+- **O que a Meta pede:** login do Facebook e um cartão cadastrado na conta da Meta (a Skedoole não vê nem guarda o cartão).
+
 ## Perguntas frequentes (FAQ)
 
 **A Skedoole é boa para quem trabalha sozinho(a)?**
@@ -107,7 +120,7 @@ Não. O cliente agenda direto pelo link do negócio no navegador ou conversando 
 Não. Ela consulta apenas horários realmente livres na agenda, confirma com o cliente antes de remarcar ou cancelar e encaminha para atendimento humano quando houver dúvida. O dono pode ler todo o histórico e pausar a IA quando quiser.
 
 **Tem taxa extra para usar a inteligência artificial no WhatsApp?**
-Não. A Secretária IA faz parte de todos os planos pagos com franquia de 1.000 mensagens por profissional/mês. Durante os 14 dias de teste grátis, há uma franquia de 300 mensagens para experimentar sem cartão.
+Na mensalidade da Skedoole não há add-on separado: a Secretária IA faz parte de todos os planos pagos (franquia interna de 1.000 mensagens por profissional/mês; 300 mensagens no teste grátis de 14 dias sem cartão). Ao conectar o WhatsApp oficial da Meta, as tarifas de envio são pagas direto à Meta: cerca de R$ 0,035 por aviso automático e 1.000 mensagens de texto grátis/mês da Meta (respostas da Secretária, chat pelo Skedoole e avisos na janela de 24h); depois delas, a Meta cobra cada uma. Sem conectar, o custo de mensagem é R$ 0.
 
 **A Skedoole cobra comissão sobre agendamentos ou exige participar de marketplace?**
 Não. A plataforma não cobra comissão por agendamento e os clientes pertencem exclusivamente ao negócio, em conformidade com a LGPD.

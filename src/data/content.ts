@@ -266,11 +266,11 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Quanto custa?",
-    a: "R$ 59,90/mês para o primeiro profissional e R$ 39,90 por profissional a mais, com desconto por volume a partir do 6º. Tudo incluso: agenda, lembretes e a IA no WhatsApp — sem add-on e sem taxa extra por IA. Você testa 14 dias grátis, sem cartão, já com a IA no WhatsApp atendendo.",
+    a: "R$ 59,90/mês para o primeiro profissional e R$ 39,90 por profissional a mais, com desconto por volume a partir do 6º. Tudo incluso na mensalidade: agenda, lembretes e a Secretária IA no WhatsApp — sem add-on e sem fidelidade. Você testa 14 dias grátis, sem cartão. Ao conectar o WhatsApp oficial da Meta, as tarifas de envio são pagas direto à Meta (fora da mensalidade): cerca de R$ 0,035 por aviso automático (ex.: 10 atendimentos/dia ≈ R$ 18/mês em 26 dias) e 1.000 mensagens de texto grátis/mês na Meta para respostas da Secretária e avisos na janela de 24h; depois delas, a Meta cobra cada uma. Sem conectar, o custo de mensagem é R$ 0.",
   },
   {
     q: "Preciso de um número de WhatsApp só pra isso?",
-    a: "Não. Você conecta o WhatsApp da sua loja lendo um QR code, como no WhatsApp Web, e continua usando o celular normalmente. A IA responde nesse mesmo número.",
+    a: "Não. A conexão usa o WhatsApp oficial da Meta em coexistência (login do Facebook e cartão cadastrado na própria conta da Meta; a Skedoole não vê nem guarda o cartão). Você continua usando o WhatsApp Business no celular normalmente — e o que você digita no celular segue grátis. Listas de transmissão param, mensagens temporárias são desativadas e o WhatsApp no computador desconecta uma vez.",
   },
   {
     q: "A IA pode marcar errado?",

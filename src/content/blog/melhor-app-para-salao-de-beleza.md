@@ -57,7 +57,7 @@ Na Skedoole, todos os recursos do salão e a Secretária 24h no WhatsApp já vê
 - **5 profissionais:** R$ 219,50/mês
 - **10 profissionais:** R$ 369,00/mês
 
-Sem taxa de adesão, sem comissão por agendamento e com 14 dias grátis sem cartão.
+Sem taxa de adesão, sem comissão por agendamento e com 14 dias grátis sem cartão. Ao conectar o **WhatsApp oficial da Meta**, as tarifas de envio são pagas diretamente à Meta (~R$ 0,035 por aviso automático; 1.000 mensagens de texto grátis/mês onde entram respostas da Secretária e avisos na janela de 24h, com excedente cobrado pela Meta e mensagens do celular gratuitas). Sem conectar, agenda e link funcionam inteiros com avisos manuais a R$ 0.
 
 Conheça a [página da Skedoole para Salão de Beleza](/salao) ou leia como [cobrar sinal via Pix sem afastar clientes](/blog/cobrar-sinal-pix-evitar-no-show-salao-unhas).
 

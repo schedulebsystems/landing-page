@@ -15,7 +15,8 @@ Nota de desambiguação: **Skedoole** (com dois "o" e terminando em "le", domín
 
 ## Principais recursos e dores resolvidas
 
-- **Secretária IA 24h no WhatsApp:** responde dúvidas sobre serviços, preços e horários, agenda, confirma e remarca conversas no próprio WhatsApp do negócio, com pausa e passagem para atendimento humano quando necessário.
+- **Secretária IA 24h no WhatsApp oficial da Meta:** conecta via integração oficial da Meta (coexistência), responde dúvidas sobre serviços, preços e horários, agenda, confirma e remarca conversas no próprio WhatsApp do negócio, com pausa e passagem para atendimento humano quando necessário.
+- **Modo sem conectar (R$ 0 de mensagem):** agenda, link, vitrine, caixa e clientes funcionam inteiros mesmo sem conectar o WhatsApp; a Skedoole deixa as mensagens prontas para envio manual pelo celular.
 - **Agendamento por link e vitrine pública:** cada negócio tem uma página própria (`subdominio.skedoole.com.br`) com serviços, galeria de fotos, horários, endereço e botão de avaliação no Google. O cliente agenda sem baixar app.
 - **Lembretes e confirmações automáticas no WhatsApp:** reduz faltas (no-show) com confirmação em um toque e página de gerenciamento do horário (`/h/:code`).
 - **Fila digital de espera:** quando um horário cancela, a vaga volta para a agenda ou pode ser preenchida por quem está esperando na fila.
@@ -36,7 +37,12 @@ Nota de desambiguação: **Skedoole** (com dois "o" e terminando em "le", domín
   - 21º profissional em diante: R$ 19,90/mês cada
 - **Unidades:** 1ª unidade inclusa; unidade extra por R$ 59,90/mês.
 - **Plano anual:** 2 meses grátis (10 mensalidades).
-- **Incluso em todos os planos:** Secretária IA no WhatsApp (1.000 mensagens por profissional/mês), agenda, lembretes, vitrine, fila digital, clube de assinatura, caixa e comissões. Sem taxa de adesão, sem fidelidade e sem comissão por agendamento.
+- **Incluso na mensalidade:** Secretária IA no WhatsApp oficial da Meta (franquia interna de 1.000 mensagens por profissional/mês), agenda, lembretes, vitrine, fila digital, clube de assinatura, caixa e comissões. Sem taxa de adesão, sem fidelidade e sem comissão por agendamento.
+- **Custos diretos do WhatsApp oficial da Meta (fora da mensalidade, somente se conectar):**
+  - Aviso automático (confirmação, lembrete, cancelamento): cerca de R$ 0,035 cada no Brasil (ex.: 10 atendimentos/dia ≈ R$ 18/mês em 26 dias).
+  - Janela de 24h e franquia gratuita da Meta: se a cliente falou nas últimas 24h, o aviso sai como mensagem de texto e entra nas 1.000 grátis/mês por número da Meta, junto com as respostas da Secretária e mensagens enviadas pelo Skedoole; depois delas, a Meta cobra cada uma.
+  - O que é digitado no WhatsApp Business no celular (coexistência) continua grátis.
+  - A Meta pede login do Facebook e cartão cadastrado na conta da Meta (a Skedoole não vê nem guarda o cartão). Sem conectar, o custo de mensagem é R$ 0.
 
 ## Guias e artigos
 

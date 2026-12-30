@@ -45,7 +45,7 @@ Deixe claro que, avisando com antecedência (por exemplo, 12h ou 24h antes), a c
 Quando o sinal cai direto na sua chave Pix, não há taxa escondida nem demora para o dinheiro cair no caixa. Na **Skedoole**, você ativa o sinal, define o percentual e confere os pagamentos pendentes direto na tela do dia (**Meu Dia**).
 
 ### 5. Some com lembrete automático no WhatsApp
-Mesmo com sinal pago, o lembrete automático evita esquecimento por correria do dia a dia e reforça a experiência profissional do seu espaço.
+Mesmo com sinal pago, o lembrete automático evita esquecimento por correria do dia a dia e reforça a experiência profissional do seu espaço. Na Skedoole, os avisos automáticos usam a integração oficial da Meta (~R$ 0,035 por aviso pagos direto à Meta; ou dentro das 1.000 mensagens grátis/mês se a cliente falou com você nas últimas 24h). Sem conectar, você envia o aviso pronto à mão a R$ 0.
 
 ## Quando combinar sinal + fila digital
 
