@@ -12,11 +12,11 @@ import fLash from "../assets/fotos/lash.jpg";
 import fPes from "../assets/fotos/pes.jpg";
 
 const itens = [
-  { foto: fBarbearia, fotoAlt: "Barbeiro fazendo corte em cliente", pos: "40% 30%", img: pente, alt: "Pente de barbeiro", nome: "Barbearia", texto: "Corte e barba em sequência, com encaixe no fim da tarde." },
-  { foto: fSalao, fotoAlt: "Cabeleireira atendendo cliente no salão", pos: "62% 40%", img: escova, alt: "Escova redonda", nome: "Salão", texto: "Escova, coloração e química, cada uma com o tempo de cada profissional." },
-  { foto: fManicure, fotoAlt: "Manicure lixando as unhas de uma cliente", pos: "55% 50%", img: esmalte, alt: "Vidro de esmalte", nome: "Manicure e nail designer", texto: "Pé e mão, alongamento e manutenção na agenda de cada manicure." },
-  { foto: fLash, fotoAlt: "Profissional fazendo extensão de cílios", pos: "55% 50%", img: pinca, alt: "Pinça de sobrancelha", nome: "Lash e sobrancelha", texto: "Lash lift, extensão de cílios e design sem buraco entre uma e outra." },
-  { foto: fPes, fotoAlt: "Atendimento de spa dos pés", pos: "30% 50%", img: toalhas, alt: "Toalhas de spa enroladas", nome: "Spa dos pés e podologia", texto: "Sessões marcadas e lembrete antes do horário, sem você precisar ligar." },
+  { href: "/barbearia", foto: fBarbearia, fotoAlt: "Barbeiro fazendo corte em cliente", pos: "40% 30%", img: pente, alt: "Pente de barbeiro", nome: "Barbearia", texto: "Corte e barba em sequência, com encaixe no fim da tarde." },
+  { href: "/salao", foto: fSalao, fotoAlt: "Cabeleireira atendendo cliente no salão", pos: "62% 40%", img: escova, alt: "Escova redonda", nome: "Salão", texto: "Escova, coloração e química, cada uma com o tempo de cada profissional." },
+  { href: "/unhas", foto: fManicure, fotoAlt: "Manicure lixando as unhas de uma cliente", pos: "55% 50%", img: esmalte, alt: "Vidro de esmalte", nome: "Manicure e nail designer", texto: "Pé e mão, alongamento e manutenção na agenda de cada manicure." },
+  { href: "/estetica", foto: fLash, fotoAlt: "Profissional fazendo extensão de cílios", pos: "55% 50%", img: pinca, alt: "Pinça de sobrancelha", nome: "Lash e sobrancelha", texto: "Lash lift, extensão de cílios e design sem buraco entre uma e outra." },
+  { href: "/estetica", foto: fPes, fotoAlt: "Atendimento de spa dos pés", pos: "30% 50%", img: toalhas, alt: "Toalhas de spa enroladas", nome: "Spa dos pés e podologia", texto: "Sessões marcadas e lembrete antes do horário, sem você precisar ligar." },
 ];
 ---
 <section id="pra-quem" class="c-sec pq c-mesh" style="--m1x:15%;--m1y:20%;--m2x:90%;--m2y:80%" aria-labelledby="pq-titulo">
@@ -31,14 +31,17 @@ const itens = [
     <ul class="pq-lista">
       {itens.map((i, n) => (
         <li class="pq-item" data-sobe style={`--d:${n}`}>
-          <div class="pq-midia">
-            <Image src={i.foto} alt={i.fotoAlt} widths={[320, 480, 640, 800]} sizes="(min-width: 960px) 19vw, 46vw" class="pq-foto" style={`object-position:${i.pos}`} loading="lazy" />
-            <div class="pq-obj c-parallax" style={`--vel:${[0.6, 1.3, 0.9, 1.6, 1.1][n]};--gira:${n % 2 ? 1 : -1}`}>
-              <Image src={i.img} alt="" widths={[160, 240]} sizes="120px" class="pq-img" />
+          <a href={i.href} class="pq-link">
+            <div class="pq-midia">
+              <Image src={i.foto} alt={i.fotoAlt} widths={[320, 480, 640, 800]} sizes="(min-width: 960px) 19vw, 46vw" class="pq-foto" style={`object-position:${i.pos}`} loading="lazy" />
+              <div class="pq-obj c-parallax" style={`--vel:${[0.6, 1.3, 0.9, 1.6, 1.1][n]};--gira:${n % 2 ? 1 : -1}`}>
+                <Image src={i.img} alt="" widths={[160, 240]} sizes="120px" class="pq-img" />
+              </div>
             </div>
-          </div>
-          <h3 class="pq-nome">{i.nome}</h3>
-          <p class="pq-texto">{i.texto}</p>
+            <h3 class="pq-nome">{i.nome}</h3>
+            <p class="pq-texto">{i.texto}</p>
+            <span class="pq-ver">Ver solução →</span>
+          </a>
         </li>
       ))}
     </ul>
@@ -60,6 +63,28 @@ const itens = [
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2.5rem 1.25rem;
+  }
+  .pq-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  .pq-link:hover .pq-nome {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .pq-ver {
+    display: inline-block;
+    margin-top: 0.65rem;
+    font-size: var(--t-mini);
+    font-weight: 600;
+    color: var(--tinta);
+    opacity: 0.72;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .pq-link:hover .pq-ver {
+    opacity: 1;
+    transform: translateX(2px);
   }
   .pq-midia {
     position: relative;

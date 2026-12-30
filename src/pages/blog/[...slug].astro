@@ -20,23 +20,67 @@ const url = `${SITE.url}/blog/${post.slug}`;
 const title = post.data.title;
 const description = post.data.description;
 const ogImageURL = `${SITE.url}${SITE.ogImage}`;
+const faqs = post.data.faqs ?? [];
+const graph: Record<string, unknown>[] = [
+  {
+    "@type": "BlogPosting",
+    headline: post.data.title,
+    description: post.data.description,
+    inLanguage: "pt-BR",
+    datePublished: post.data.pubDate.toISOString(),
+    dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
+    author: { "@type": "Organization", name: post.data.author },
+    publisher: {
+      "@type": "Organization",
+      name: SITE.legalName,
+      url: SITE.url,
+      logo: {
+        "@type": "ImageObject",
+        url: new URL("/favicon-512.png", SITE.url).href,
+      },
+    },
+    mainEntityOfPage: url,
+    url,
+    image: ogImageURL,
+    keywords: post.data.tags.join(", "),
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Início",
+        item: `${SITE.url}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blog",
+        item: `${SITE.url}/blog`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: post.data.title,
+        item: url,
+      },
+    ],
+  },
+];
+if (faqs.length > 0) {
+  graph.push({
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  });
+}
 const jsonLdObject = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: post.data.title,
-  description: post.data.description,
-  datePublished: post.data.pubDate.toISOString(),
-  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
-  author: { "@type": "Organization", name: post.data.author },
-  publisher: {
-    "@type": "Organization",
-    name: SITE.legalName,
-    url: SITE.url,
-  },
-  mainEntityOfPage: url,
-  url,
-  image: ogImageURL,
-  keywords: post.data.tags.join(", "),
+  "@graph": graph,
 };
 ---
 
@@ -86,6 +130,20 @@ const jsonLdObject = {
     <div class="prose">
       <Content />
     </div>
+
+    {faqs.length > 0 && (
+      <section class="post-faq" aria-labelledby="post-faq-title">
+        <h2 id="post-faq-title">Perguntas frequentes</h2>
+        <div class="post-faq-list">
+          {faqs.map((f) => (
+            <details class="post-faq-item">
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
 
     <footer class="post-footer">
       <a href={`${SITE.appUrl}/criar-conta`} class="btn btn-primary">
@@ -201,6 +259,89 @@ const jsonLdObject = {
     border: none;
     border-top: 1px solid var(--cor-borda, rgba(0, 0, 0, 0.08));
     margin-block: 2rem;
+  }
+  .prose :global(blockquote) {
+    margin-block: 1.5rem;
+    padding: 0.9rem 1.25rem;
+    border-left: 3px solid var(--cor-primaria);
+    background: var(--cor-cards);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    color: var(--cor-texto-secundario);
+  }
+  .prose :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    margin-block: 1.5rem 2rem;
+    font-size: 0.92rem;
+    display: block;
+    overflow-x: auto;
+  }
+  .prose :global(th),
+  .prose :global(td) {
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--cor-borda-geral, rgba(0, 0, 0, 0.1));
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .prose :global(th) {
+    background: var(--cor-cards);
+    font-weight: 600;
+    color: var(--cor-texto-primario);
+    white-space: nowrap;
+  }
+  .post-faq {
+    max-width: 68ch;
+    margin: 3rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--cor-borda-geral, rgba(0, 0, 0, 0.08));
+  }
+  .post-faq h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.5vw, 1.75rem);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+  .post-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .post-faq-item {
+    background: var(--cor-cards);
+    border: 1px solid var(--cor-borda-geral, rgba(0, 0, 0, 0.08));
+    border-radius: var(--radius-md);
+    padding: 0 1.25rem;
+  }
+  .post-faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding-block: 1rem;
+    color: var(--cor-texto-primario);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+  }
+  .post-faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+  .post-faq-item summary::after {
+    content: "+";
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--cor-subtitulos);
+    flex-shrink: 0;
+  }
+  .post-faq-item[open] summary::after {
+    content: "−";
+  }
+  .post-faq-item p {
+    margin: 0 0 1rem;
+    line-height: 1.65;
+    color: var(--cor-texto-secundario);
+    font-size: 0.95rem;
   }
   .post-footer {
     margin-top: 3rem;

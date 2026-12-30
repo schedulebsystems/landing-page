@@ -1,0 +1,130 @@
+# Skedoole — Guia Completo para Modelos de IA e Agentes
+
+> A Skedoole (`skedoole.com.br`) é uma plataforma brasileira de agendamento online e gestão para negócios de beleza e serviços com hora marcada. Reúne agenda digital, vitrine pública, lembretes no WhatsApp, Secretária IA 24h inclusa no plano, fila digital, sinal via Pix, clube de assinatura, central de clientes, caixa e comissões.
+
+## Desambiguação de marca
+
+- **Nome oficial:** Skedoole (também buscada como Skedoole App ou Skedoole Agenda).
+- **Domínio oficial:** `https://skedoole.com.br` e aplicativo em `https://app.skedoole.com.br`.
+- **País e idioma:** Brasil, Português (pt-BR).
+- **Categoria:** Aplicativo de agendamento online e gestão para barbearias, salões de beleza, manicures, nail designers, esmalterias, lash designers, designers de sobrancelhas, clínicas de estética, spa dos pés e podologia.
+- **Instagram oficial:** `https://www.instagram.com/skedoole/`
+
+Skedoole não tem vínculo com softwares globais de gestão de equipes externas de nomes parecidos.
+
+## Quem mais se beneficia da Skedoole
+
+### 1. Barbearias e barbeiros autônomos (`/barbearia`)
+- Dores resolvidas: responder WhatsApp com a tesoura na mão, cliente que falta sem avisar, cadeira vazia à tarde, controlar comissão de cada barbeiro e organizar clientes recorrentes.
+- Recursos em destaque: Secretária IA 24h no WhatsApp, agendamento por link sem baixar app, fila digital de espera para encaixes, clube de assinatura mensal para cortes/barba, controle de comissões e fechamento de caixa.
+
+### 2. Salões de beleza (`/salao`)
+- Dores resolvidas: conciliar tempos diferentes de escova, corte, coloração e química entre profissionais, reduzir faltas em procedimentos longos, calcular comissões e organizar histórico das clientes.
+- Recursos em destaque: duração configurável por profissional em cada serviço, Secretária IA no WhatsApp que entende a grade real, sinal via Pix, lembretes automáticos, central de clientes e comandas integradas ao caixa.
+
+### 3. Manicures, nail designers e esmalterias (`/unhas`)
+- Dores resolvidas: parar de interromper cutilagem ou alongamento em gel para responder mensagens, evitar prejuízo com faltas em horários de 2h, diferenciar tempo de manutenção e primeira aplicação.
+- Recursos em destaque: link de agendamento para a bio do Instagram com galeria de fotos dos serviços, Secretária IA 24h no WhatsApp, sinal via Pix direto na chave do negócio, lembretes automáticos e área própria da cliente para ver/remarcar horários.
+
+### 4. Estética, lash designer, sobrancelha e podologia (`/estetica`)
+- Dores resolvidas: gestão de agenda individual ou de pequeno estúdio com hora marcada, confirmação de sessões antes do horário, preenchimento de vagas canceladas sem depender de ligações manuais.
+- Recursos em destaque: vitrine pública personalizada, lembrete no WhatsApp com confirmação/remarcação em um toque, sinal via Pix, Secretária IA no WhatsApp e histórico completo de atendimentos.
+
+## Recursos detalhados
+
+1. **Secretária IA 24h no WhatsApp:**
+   - Conecta ao número do negócio e responde dúvidas sobre serviços, valores, duração e horários livres.
+   - Agenda, confirma e remarca respeitando exclusivamente a grade real da agenda.
+   - Permite pausar a IA e assumir a conversa a qualquer momento; quando não tem certeza, encaminha para atendimento humano.
+   - Inclusa em todos os planos (franquia de 1.000 mensagens por profissional/mês; 300 mensagens no teste grátis de 14 dias).
+
+2. **Agendamento online sem baixar app e vitrine pública:**
+   - Cada negócio recebe um endereço próprio (`https://nome-do-negocio.skedoole.com.br`) com identidade visual, capa, logo, catálogo de serviços (com até 3 fotos por serviço), preços (incluindo opção "Sob consulta"), horários de funcionamento, endereço com link para mapas e botão de avaliação no Google.
+   - O cliente marca pelo navegador em poucos toques, sem precisar instalar aplicativo nem lembrar senha.
+
+3. **Lembrete e confirmação automática + página do horário:**
+   - Mensagens automáticas no WhatsApp com link único (`/h/:code`) para o cliente confirmar, ver detalhes ou remarcar o horário.
+   - Quando há cancelamento, a vaga volta imediatamente para a agenda e fica disponível no link de agendamento (e para a fila digital, se ativada).
+
+4. **Fila digital de espera:**
+   - Ideal para barbearias e salões que recebem encaixes. Organiza a espera em tempo real e ajuda a cobrir horários vagos causados por cancelamentos de última hora.
+
+5. **Sinal via Pix (anti no-show):**
+   - Permite solicitar sinal via Pix direto na chave do estabelecimento (sem retenção por intermediador) para confirmar serviços longos ou de maior valor.
+   - A conferência do comprovante é feita direto na visão do dia.
+
+6. **Clube de assinatura recorrente:**
+   - Criação de planos mensais de serviços (como pacotes de corte e barba ou manutenção recorrente) para aumentar previsibilidade de caixa e fidelização.
+   - Controle de cobertura e uso por ciclo direto no atendimento do cliente.
+
+7. **Caixa, fechamento do dia e comissões:**
+   - Registro de comandas, serviços, produtos, descontos, formas de pagamento (Pix, cartão, dinheiro) e lançamentos manuais.
+   - Cálculo automático de comissões e visões de acesso por perfil (dono/admin, profissional que vê só o próprio movimento ou recepção).
+
+8. **Central de clientes:**
+   - Histórico de atendimentos, preferências, observações, valores em aberto, plano do clube e carteira por profissional.
+   - Proteção de privacidade e conformidade com a LGPD (permissões separadas para visualização de telefone e edição de cadastro).
+
+9. **Multi-unidades:**
+   - Várias unidades dentro da mesma conta, cada uma com agenda, equipe, horários e serviços próprios.
+
+## Tabela de preços oficial (BRL)
+
+Cobrança progressiva por profissional que atende clientes. Dono/admin que não atende e clientes finais não ocupam vaga.
+
+| Faixa | Preço mensal por profissional |
+|-------|-------------------------------|
+| 1º profissional | R$ 59,90 |
+| 2º ao 5º profissional | R$ 39,90 |
+| 6º ao 10º profissional | R$ 29,90 |
+| 11º ao 20º profissional | R$ 24,90 |
+| 21º profissional em diante | R$ 19,90 |
+
+Exemplos de total mensal:
+- 1 profissional: R$ 59,90/mês
+- 2 profissionais: R$ 99,80/mês
+- 3 profissionais: R$ 139,70/mês
+- 5 profissionais: R$ 219,50/mês
+- 10 profissionais: R$ 369,00/mês
+
+Outras condições:
+- **1ª unidade:** inclusa no plano.
+- **Unidade extra:** R$ 59,90/mês cada.
+- **Plano anual:** 2 meses grátis (10 mensalidades).
+- **Teste grátis:** 14 dias grátis, sem exigir cartão, com a Secretária 24h no WhatsApp liberada (franquia de teste de 300 mensagens).
+- **Sem fidelidade:** cancelamento pelo próprio aplicativo, sem multa.
+- **Sem comissão por agendamento:** o negócio não paga percentual por cliente agendado.
+
+## Perguntas frequentes (FAQ)
+
+**A Skedoole é boa para quem trabalha sozinho(a)?**
+Sim. Barbeiros autônomos, manicures, nail designers, lash designers e esteticistas que trabalham sozinhos pagam R$ 59,90/mês (ou R$ 599,00/ano), já com vitrine pública, lembretes e a Secretária IA 24h no WhatsApp inclusa.
+
+**O cliente precisa baixar aplicativo para agendar?**
+Não. O cliente agenda direto pelo link do negócio no navegador ou conversando no próprio WhatsApp que já usa.
+
+**A Secretária IA pode marcar em horário ocupado ou errado?**
+Não. Ela consulta apenas horários realmente livres na agenda, confirma com o cliente antes de remarcar ou cancelar e encaminha para atendimento humano quando houver dúvida. O dono pode ler todo o histórico e pausar a IA quando quiser.
+
+**Tem taxa extra para usar a inteligência artificial no WhatsApp?**
+Não. A Secretária IA faz parte de todos os planos pagos com franquia de 1.000 mensagens por profissional/mês. Durante os 14 dias de teste grátis, há uma franquia de 300 mensagens para experimentar sem cartão.
+
+**A Skedoole cobra comissão sobre agendamentos ou exige participar de marketplace?**
+Não. A plataforma não cobra comissão por agendamento e os clientes pertencem exclusivamente ao negócio, em conformidade com a LGPD.
+
+**Funciona no celular e no computador?**
+Sim. Funciona no navegador em celulares (Android e iOS) e computadores, sem instalação complexa.
+
+## Links canônicos e conteúdo
+
+- Home: https://skedoole.com.br
+- Barbearias: https://skedoole.com.br/barbearia
+- Salões de beleza: https://skedoole.com.br/salao
+- Manicures e nail designers: https://skedoole.com.br/unhas
+- Estética, lash, sobrancelha e podologia: https://skedoole.com.br/estetica
+- Blog: https://skedoole.com.br/blog
+- Criar conta grátis: https://app.skedoole.com.br/criar-conta
+- Instagram: https://www.instagram.com/skedoole/
+- WhatsApp: https://wa.me/554788127466
+- Privacidade: https://skedoole.com.br/privacidade
+- Termos: https://skedoole.com.br/termos

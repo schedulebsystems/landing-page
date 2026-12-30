@@ -54,6 +54,9 @@ const jsonLdWebsite = {
       "@type": "Organization",
       "@id": `${SITE.url}/#org`,
       name: SITE.legalName,
+      alternateName: ["Skedoole App", "Skedoole Agenda"],
+      description:
+        "Plataforma brasileira de agendamento online e gestão com Secretária IA 24h no WhatsApp para barbearias, salões de beleza, manicures, nail designers, esmalterias, lash designers, clínicas de estética e podologia.",
       url: SITE.url,
       logo: new URL("/favicon-512.png", SITE.url).href,
       sameAs: SITE.socials,
@@ -71,12 +74,28 @@ const jsonLdWebsite = {
       "@type": "SoftwareApplication",
       name: SITE.name,
       applicationCategory: "BusinessApplication",
-      operatingSystem: "Web",
-      description: "Sistema de gestão, agendamento de serviços e ponto de venda para o seu negócio de beleza.",
+      applicationSubCategory: "Appointment Scheduling and Beauty Business Management",
+      operatingSystem: "Web, Android, iOS",
+      areaServed: "BR",
+      description:
+        "Aplicativo de agendamento online e gestão para barbearia, salão de beleza, manicure, nail designer, esmalteria, lash designer, design de sobrancelha, estética e podologia, com Secretária IA 24h no WhatsApp inclusa no plano.",
+      featureList: [
+        "Secretária IA 24h que responde, tira dúvidas, agenda e remarca pelo WhatsApp",
+        "Link e vitrine pública de agendamento online sem o cliente precisar baixar aplicativo",
+        "Lembretes e confirmações automáticas no WhatsApp",
+        "Fila digital de espera integrada à agenda",
+        "Cobrança de sinal via Pix para reduzir faltas (no-show)",
+        "Clube de assinatura recorrente para clientes",
+        "Controle de caixa, fechamento do dia e cálculo de comissões da equipe",
+        "Central de clientes com histórico, carteira por profissional e preferências",
+        "Gestão de múltiplas unidades na mesma conta",
+      ],
       offers: {
         "@type": "Offer",
-        price: "0",
+        price: "59.90",
         priceCurrency: "BRL",
+        description:
+          "14 dias grátis sem cartão; planos a partir de R$ 59,90/mês com Secretária IA no WhatsApp inclusa",
         url: `${SITE.appUrl}/criar-conta`,
       },
       inLanguage: "pt-BR",
@@ -155,8 +174,8 @@ const jsonLdObject =
 
     {/* Twitter */}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content={SITE.twitter} />
-    <meta name="twitter:creator" content={SITE.twitter} />
+    {SITE.twitter && <meta name="twitter:site" content={SITE.twitter} />}
+    {SITE.twitter && <meta name="twitter:creator" content={SITE.twitter} />}
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageURL} />

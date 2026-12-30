@@ -14,25 +14,52 @@ import FAQ from "@sections/FAQ.astro";
 import CTA from "@sections/CTA.astro";
 import { FAQS, NAV_LINKS_EXPERIENCIA, FOOTER_LINKS_EXPERIENCIA } from "@data/content";
 import { getSegment, type SegmentKey } from "@data/segments";
+import { SITE } from "@config/site";
 
 interface Props {
   segment: SegmentKey;
 }
 
 const seg = getSegment(Astro.props.segment);
+const pageFaqs = [...(seg.faqs ?? []), ...FAQS.slice(0, 6)];
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Início",
+      item: `${SITE.url}/`,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: seg.label,
+      item: `${SITE.url}${seg.path}`,
+    },
+  ],
+};
 ---
 <Base
   title={seg.seo.title}
   description={seg.seo.description}
   canonical={seg.path}
 >
+  <Fragment slot="head">
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(breadcrumbJsonLd)}
+    />
+  </Fragment>
   <Nav links={NAV_LINKS_EXPERIENCIA} />
   <main id="main">
     <LiveSandbox segment={seg.key} />
     <ProblemSolution segment={seg.key} />
     <Testimonials segment={seg.key} />
     <Pricing />
-    <FAQ />
+    <FAQ faqs={pageFaqs} />
     <CTA />
   </main>
   <Footer links={FOOTER_LINKS_EXPERIENCIA} />
@@ -45,7 +72,7 @@ const seg = getSegment(Astro.props.segment);
   set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: FAQS.map((f) => ({
+    mainEntity: pageFaqs.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },

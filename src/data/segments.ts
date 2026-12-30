@@ -49,6 +49,8 @@ export interface SegQueueEntry {
   initials: string;
 }
 
+import type { Faq } from "@data/content";
+
 export interface Segment {
   key: SegmentKey;
   path: string;
@@ -84,6 +86,8 @@ export interface Segment {
   demo: { professionalId: string; serviceId: string; slot: string };
   /** Cenas da seção "O dia real" que mencionam serviço/profissional. */
   scene: { service: string; pro: string; price: number; filler: string };
+  /** Perguntas frequentes específicas do segmento (exibidas na página + JSON-LD FAQPage). */
+  faqs?: Faq[];
 }
 
 const DATAS = {
@@ -98,12 +102,12 @@ const BARBEARIA: Segment = {
   label: "Barbearia",
   ctaPlace: "na minha barbearia",
   seo: {
-    title: "Agenda online para barbearia",
+    title: "App e agenda online para barbearia e barbeiros",
     description:
-      "Agenda online para barbearia: o cliente marca pelo link, o lembrete confirma no WhatsApp e a fila cobre quem cancela. 14 dias grátis, sem cartão.",
+      "App de agendamento para barbeiros e barbearias: cliente marca pelo link, Secretária IA 24h atende no WhatsApp, fila digital cobre cancelamentos e clube de assinatura fideliza. 14 dias grátis.",
   },
   hero: {
-    eyebrow: "Para barbearias",
+    eyebrow: "Para barbearias e barbeiros",
     lead: "Sua cadeira não fica",
     highlight: "vazia",
     lede: "O cliente marca sozinho, o lembrete confirma e a fila cobre quem cancela. Você só atende.",
@@ -151,6 +155,24 @@ const BARBEARIA: Segment = {
   ],
   demo: { professionalId: "bruno", serviceId: "corte", slot: "15:00" },
   scene: { service: "Corte", pro: "Bruno", price: 50, filler: "Marcos Vinícius" },
+  faqs: [
+    {
+      q: "O que avaliar ao escolher o melhor app para barbeiros e barbearia?",
+      a: "Priorize quatro pontos: agendamento sem o cliente precisar baixar aplicativo, atendimento automático no WhatsApp (com Secretária IA inclusa), fila digital para cobrir horários cancelados e controle de comissões por barbeiro. A Skedoole reúne tudo isso em um plano único, sem cobrar comissão por corte.",
+    },
+    {
+      q: "A Skedoole tem clube de assinatura para barbearia?",
+      a: "Sim. Você cria planos mensais de corte, barba ou combo, acompanha a cobertura e o uso de cada assinante por ciclo e ganha previsibilidade de caixa sem planilha.",
+    },
+    {
+      q: "Como funciona a fila digital quando um cliente cancela?",
+      a: "Quando alguém cancela ou remarca pelo link, o horário volta na hora para a agenda e a fila digital ajuda a preencher a vaga com quem já está esperando atendimento na barbearia.",
+    },
+    {
+      q: "Consigo controlar a comissão de cada barbeiro?",
+      a: "Sim. Cada atendimento registra o profissional, serviços, produtos e forma de pagamento. O sistema calcula a comissão automaticamente e permite dar acesso individual para cada barbeiro ver apenas a própria agenda e movimento.",
+    },
+  ],
 };
 
 const SALAO: Segment = {
@@ -159,9 +181,9 @@ const SALAO: Segment = {
   label: "Salão de beleza",
   ctaPlace: "no meu salão",
   seo: {
-    title: "Agenda online para salão de beleza",
+    title: "App e agenda online para salão de beleza",
     description:
-      "Agenda online para salão de beleza: a cliente marca pelo link, o lembrete confirma no WhatsApp e a fila cobre quem cancela. 14 dias grátis, sem cartão.",
+      "App de agendamento para salão de beleza: cliente marca pelo link, Secretária IA 24h atende no WhatsApp, lembretes reduzem faltas, sinal via Pix e comissões sem planilha. 14 dias grátis.",
   },
   hero: {
     eyebrow: "Para salões de beleza",
@@ -212,6 +234,24 @@ const SALAO: Segment = {
   ],
   demo: { professionalId: "renata", serviceId: "escova", slot: "15:00" },
   scene: { service: "Escova", pro: "Renata", price: 60, filler: "Vanessa Prado" },
+  faqs: [
+    {
+      q: "O que faz diferença no melhor app para salão de beleza?",
+      a: "Um bom app para salão precisa permitir durações diferentes por profissional no mesmo serviço, agendamento simples pelo navegador, lembrete e confirmação automática no WhatsApp, sinal via Pix para procedimentos longos e fechamento de caixa com comissões.",
+    },
+    {
+      q: "Dá para configurar tempos diferentes para cada cabeleireira?",
+      a: "Sim. Cada serviço tem uma duração padrão, mas você pode ajustar o tempo de execução por profissional para que a grade reflita a rotina real da sua equipe.",
+    },
+    {
+      q: "Como reduzir faltas em coloração, mechas e química?",
+      a: "Você combina lembretes automáticos no WhatsApp com cobrança de sinal via Pix direto na sua chave para serviços longos ou de maior valor. A conferência do sinal aparece no próprio dia da agenda.",
+    },
+    {
+      q: "Funciona para serviços com preço sob consulta?",
+      a: "Sim. Serviços que exigem avaliação prévia podem aparecer como 'Sob consulta' na vitrine e no link de agendamento, e o valor final é informado direto na comanda após o atendimento.",
+    },
+  ],
 };
 
 const ESTETICA: Segment = {
@@ -220,12 +260,12 @@ const ESTETICA: Segment = {
   label: "Estética",
   ctaPlace: "no meu estúdio",
   seo: {
-    title: "Agenda online para estética e design de sobrancelha",
+    title: "App e agenda online para estética, lash designer e sobrancelha",
     description:
-      "Agenda online para esteticista: a cliente marca pelo link, o lembrete confirma no WhatsApp e o horário cancelado volta para a agenda. 14 dias grátis, sem cartão.",
+      "App de agendamento para estética, lash designer, design de sobrancelha e podologia: Secretária IA 24h no WhatsApp, lembrete automático, sinal via Pix e 14 dias grátis sem cartão.",
   },
   hero: {
-    eyebrow: "Para estética, sobrancelha e cílios",
+    eyebrow: "Para estética, lash designer, sobrancelha e podologia",
     lead: "Sua maca não fica",
     highlight: "vazia",
     lede: "A cliente marca sozinha pelo link, o lembrete confirma no WhatsApp e o horário cancelado volta para a agenda. Você só atende.",
@@ -270,20 +310,38 @@ const ESTETICA: Segment = {
   ],
   demo: { professionalId: "camila", serviceId: "sobrancelha", slot: "15:00" },
   scene: { service: "Design de sobrancelha", pro: "Camila", price: 55, filler: "Larissa Mendes" },
+  faqs: [
+    {
+      q: "A Skedoole serve para lash designer, sobrancelha e podologia?",
+      a: "Sim. O catálogo e os tempos de atendimento são totalmente personalizáveis para extensão de cílios, lash lifting, design de sobrancelha, limpeza de pele, spa dos pés e podologia, tanto para quem atende sozinha quanto para estúdios com equipe.",
+    },
+    {
+      q: "Posso atender por hora marcada sem usar fila de espera?",
+      a: "Sim. A fila de espera é opcional. Quando alguém cancela ou remarca, o horário volta automaticamente para o seu link de agendamento para que outra cliente marque sozinha.",
+    },
+    {
+      q: "Como funciona a Secretária IA no WhatsApp para estética?",
+      a: "Ela responde dúvidas sobre serviços, valores e cuidados básicos que você informar, consulta horários realmente livres e faz o agendamento enquanto você está atendendo na maca.",
+    },
+    {
+      q: "Consigo pedir sinal via Pix para procedimentos longos?",
+      a: "Sim. Você configura o sinal via Pix na sua própria chave para reservar sessões de maior duração ou valor, reduzindo buracos na agenda.",
+    },
+  ],
 };
 
 const UNHAS: Segment = {
   key: "unhas",
   path: "/unhas",
-  label: "Manicure e unhas",
-  ctaPlace: "na minha esmalteria",
+  label: "Manicure e nail designer",
+  ctaPlace: "no meu estúdio de unhas",
   seo: {
-    title: "Agenda online para manicure e esmalteria",
+    title: "App e agenda online para manicure, nail designer e esmalteria",
     description:
-      "Agenda online para manicure: a cliente marca pelo link, o lembrete confirma no WhatsApp e o horário cancelado volta para a agenda. 14 dias grátis, sem cartão.",
+      "App de agendamento para manicure, nail designer e esmalteria: alongamento em gel e manutenção com tempos certos, Secretária IA 24h no WhatsApp, sinal via Pix e 14 dias grátis sem cartão.",
   },
   hero: {
-    eyebrow: "Para manicures e esmalterias",
+    eyebrow: "Para manicures, nail designers e esmalterias",
     lead: "Sua mesa não fica",
     highlight: "vazia",
     lede: "A cliente marca sozinha pelo link, o lembrete confirma no WhatsApp e o horário cancelado volta para a agenda. Você só atende.",
@@ -329,6 +387,24 @@ const UNHAS: Segment = {
   ],
   demo: { professionalId: "tati", serviceId: "manicure", slot: "15:00" },
   scene: { service: "Manicure", pro: "Tati", price: 35, filler: "Amanda Freitas" },
+  faqs: [
+    {
+      q: "O que avaliar no melhor app para manicure e nail designer?",
+      a: "Procure um app que deixe separar tempos de pé e mão, alongamento em gel e manutenção, ofereça link bonito para a bio do Instagram com fotos dos trabalhos, lembrete automático no WhatsApp, sinal via Pix e atendimento automático enquanto você está com as mãos ocupadas.",
+    },
+    {
+      q: "Dá para configurar durações diferentes para alongamento e manutenção?",
+      a: "Sim. Cada serviço tem sua própria duração e preço, e você pode adicionar até 3 fotos por serviço na sua vitrine pública para a cliente já escolher sabendo o resultado e o tempo.",
+    },
+    {
+      q: "Consigo cobrar sinal via Pix para reservar horário de gel?",
+      a: "Sim. Como alongamento e blindagem ocupam de 1h30 a 3h da agenda, você pode ativar o sinal via Pix direto na sua chave para confirmar a reserva e reduzir faltas de última hora.",
+    },
+    {
+      q: "Minhas clientes precisam baixar aplicativo para agendar?",
+      a: "Não. Elas abrem o link da sua bio direto no navegador ou chamam no seu WhatsApp — a Secretária IA responde e agenda mesmo quando você está atendendo.",
+    },
+  ],
 };
 
 // Home: neutra no texto, simulação de salão (público misto) e convite aos nichos.

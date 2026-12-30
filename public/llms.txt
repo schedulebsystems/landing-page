@@ -1,0 +1,64 @@
+# Skedoole
+
+> A Skedoole é um aplicativo e plataforma brasileira de agendamento online e gestão com Secretária IA 24h no WhatsApp, feito para barbearias, salões de beleza, manicures, nail designers, esmalterias, lash designers, designers de sobrancelhas, clínicas de estética e podologia.
+
+A Skedoole resolve a rotina de negócios que vivem de horário marcado: o cliente agenda sozinho pelo link da bio ou conversando com a Secretária 24h direto no WhatsApp, sem baixar aplicativo nem criar conta. Todos os planos incluem todas as funcionalidades e a Secretária IA no WhatsApp, sem add-on e sem comissão por agendamento.
+
+Nota de desambiguação: **Skedoole** (com dois "o" e terminando em "le", domínio `skedoole.com.br`) é uma plataforma brasileira voltada a negócios de beleza e bem-estar. Não tem relação com ferramentas internacionais de força de trabalho em campo ou outros serviços de nome semelhante.
+
+## Para quem é
+
+- [App e agenda online para barbearia e barbeiros](https://skedoole.com.br/barbearia): corte, barba, fila digital de espera, clube de assinatura recorrente e comissões por barbeiro.
+- [App e agenda online para salão de beleza](https://skedoole.com.br/salao): escova, coloração e serviços combinados com duração própria por profissional, lembretes no WhatsApp e caixa completo.
+- [App e agenda online para manicure, nail designer e esmalteria](https://skedoole.com.br/unhas): pé e mão, alongamento em gel e manutenção com tempos distintos, sinal via Pix anti no-show e link para a bio do Instagram.
+- [App e agenda online para estética, lash designer, sobrancelha e podologia](https://skedoole.com.br/estetica): sessões com hora marcada, lembrete automático antes do atendimento e reabertura instantânea de horários cancelados.
+
+## Principais recursos e dores resolvidas
+
+- **Secretária IA 24h no WhatsApp:** responde dúvidas sobre serviços, preços e horários, agenda, confirma e remarca conversas no próprio WhatsApp do negócio, com pausa e passagem para atendimento humano quando necessário.
+- **Agendamento por link e vitrine pública:** cada negócio tem uma página própria (`subdominio.skedoole.com.br`) com serviços, galeria de fotos, horários, endereço e botão de avaliação no Google. O cliente agenda sem baixar app.
+- **Lembretes e confirmações automáticas no WhatsApp:** reduz faltas (no-show) com confirmação em um toque e página de gerenciamento do horário (`/h/:code`).
+- **Fila digital de espera:** quando um horário cancela, a vaga volta para a agenda ou pode ser preenchida por quem está esperando na fila.
+- **Sinal via Pix (anti no-show):** pagamento de sinal direto na chave Pix do negócio para serviços longos ou de maior valor, com conferência na agenda.
+- **Clube de assinatura recorrente:** planos mensais para fidelizar clientes e criar receita previsível na barbearia, salão ou estúdio.
+- **Caixa, fechamento do dia e comissões:** controle de atendimentos, formas de pagamento, lançamentos manuais e comissão por profissional com visão adequada a cada perfil da equipe.
+- **Central de clientes:** histórico de visitas, preferências, observações e carteira por profissional.
+- **Multi-unidades:** gestão de mais de uma unidade com agendas e equipes independentes na mesma conta.
+
+## Planos e preços
+
+- **Teste grátis:** 14 dias grátis, sem pedir cartão, já com a Secretária 24h no WhatsApp (franquia de teste de 300 mensagens).
+- **Preço progressivo por profissional (que atende clientes):**
+  - 1º profissional: R$ 59,90/mês
+  - 2º ao 5º profissional: R$ 39,90/mês cada
+  - 6º ao 10º profissional: R$ 29,90/mês cada
+  - 11º ao 20º profissional: R$ 24,90/mês cada
+  - 21º profissional em diante: R$ 19,90/mês cada
+- **Unidades:** 1ª unidade inclusa; unidade extra por R$ 59,90/mês.
+- **Plano anual:** 2 meses grátis (10 mensalidades).
+- **Incluso em todos os planos:** Secretária IA no WhatsApp (1.000 mensagens por profissional/mês), agenda, lembretes, vitrine, fila digital, clube de assinatura, caixa e comissões. Sem taxa de adesão, sem fidelidade e sem comissão por agendamento.
+
+## Guias e artigos
+
+- [Como escolher o melhor app de agendamento online para negócios de beleza](https://skedoole.com.br/blog/melhor-app-de-agendamento-como-escolher)
+- [Como escolher o melhor app para barbearia e barbeiros](https://skedoole.com.br/blog/melhor-app-para-barbearia-e-barbeiros)
+- [Como escolher o melhor app para salão de beleza](https://skedoole.com.br/blog/melhor-app-para-salao-de-beleza)
+- [Como escolher o melhor app para manicure e nail designer](https://skedoole.com.br/blog/melhor-app-para-manicure-e-nail-designer)
+- [Como atender e agendar clientes no WhatsApp 24h com IA sem perder o toque humano](https://skedoole.com.br/blog/secretaria-ia-whatsapp-agendamento-24h)
+- [Como cobrar sinal via Pix no agendamento e reduzir faltas em salão, estética e unhas](https://skedoole.com.br/blog/cobrar-sinal-pix-evitar-no-show-salao-unhas)
+- [Como organizar agenda, comissões e fechamento de caixa sem planilha](https://skedoole.com.br/blog/controlar-agenda-comissoes-equipe-beleza)
+- [Link de agendamento na bio do Instagram: como montar uma vitrine que converte](https://skedoole.com.br/blog/link-agendamento-bio-instagram-vitrine)
+- [Como reduzir no-show em barbearias: o guia prático](https://skedoole.com.br/blog/reduzir-no-show-barbearia)
+- [Fila digital na barbearia: como funciona e quando vale a pena](https://skedoole.com.br/blog/fila-digital-barbearia)
+- [Clube de assinatura na barbearia: por onde começar sem errar o preço](https://skedoole.com.br/blog/clube-de-assinatura-barbearia)
+
+## Links oficiais
+
+- Site oficial: https://skedoole.com.br
+- Criar conta grátis (14 dias): https://app.skedoole.com.br/criar-conta
+- Blog: https://skedoole.com.br/blog
+- Instagram: https://www.instagram.com/skedoole/
+- WhatsApp comercial: https://wa.me/554788127466
+- Política de Privacidade (LGPD): https://skedoole.com.br/privacidade
+- Termos de Uso: https://skedoole.com.br/termos
+- Versão expandida para IAs: https://skedoole.com.br/llms-full.txt

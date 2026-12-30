@@ -34,9 +34,9 @@ export const SITE = {
   },
   locale: "pt-BR",
   lang: "pt-br",
-  defaultTitle: "Skedoole | Agenda com IA no WhatsApp pra Barbearia e Salão",
+  defaultTitle: "Skedoole | App de Agendamento com IA no WhatsApp para Beleza e Barbearia",
   description:
-    "Agenda online, lembrete automático e uma IA que atende e agenda pelo WhatsApp — sozinha, 24h, inclusa no plano. Menos no-show, mais horário ocupado, sem planilha. Teste grátis por 14 dias.",
+    "App de agendamento online com Secretária IA 24h no WhatsApp para barbearia, salão de beleza, manicure, nail designer e estética. Lembrete automático, fila digital, sinal via Pix e 14 dias grátis sem cartão.",
   ogImage: "/og.png",
   /**
    * TODO: placeholder até a 4Asset/Skedoole informar o CNPJ real.
@@ -44,26 +44,28 @@ export const SITE = {
    */
   cnpj: "00.000.000/0001-00",
   themeColor: "#FF5A24",
-  twitter: "@skedoole",
-  /**
-   * Perfis sociais usados no sameAs do JSON-LD.
-   * TODO: confirmar as URLs reais antes de publicar em produção.
-   */
+  twitter: "",
+  /** Perfis sociais reais usados no sameAs do JSON-LD. */
   socials: [
-    "https://www.instagram.com/skedoole",
-    "https://www.youtube.com/@skedoole",
-    "https://www.linkedin.com/company/skedoole",
-    "https://twitter.com/skedoole",
+    "https://www.instagram.com/skedoole/",
   ],
   author: "Equipe Skedoole",
   keywords: [
-    "agendamento online barbearia",
-    "sistema para barbearia",
-    "agenda digital salão",
-    "fila de atendimento",
+    "app de agendamento",
+    "melhor app de agendamento",
+    "app para barbearia",
+    "app para barbeiros",
+    "app para salão de beleza",
+    "app para manicure",
+    "app para nail designer",
+    "agenda online WhatsApp",
+    "secretária IA WhatsApp",
+    "sinal Pix agendamento",
+    "fila digital barbearia",
     "clube de assinatura barbearia",
+    "reduzir no-show salão",
+    "sistema para estética e sobrancelha",
     "lembrete WhatsApp agendamento",
-    "software barbearia Brasil",
   ],
 } as const;
 
